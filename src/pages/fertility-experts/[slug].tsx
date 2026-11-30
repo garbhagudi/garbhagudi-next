@@ -45,6 +45,7 @@ export const getStaticProps = async ({ params }) => {
           qualification
           designation
           medicalRegNo
+          medicalRegNoTnmc
           videoTestimonials
           keyFeaturesOfTreatment
           approachToIvfTreatment
@@ -302,6 +303,12 @@ const Doctor = ({ doctor, accordionSections }) => {
                     <div className='mb-2 text-gray-800 dark:text-gray-200'>
                       Medical Registration Number {doctorRegistration(doctor?.slug)}
                       <span className='mx-1 font-bold underline'>{doctor?.medicalRegNo}</span>
+                    </div>
+                  )}
+                  {doctor?.medicalRegNoTnmc && (
+                    <div className='mb-2 text-gray-800 dark:text-gray-200'>
+                      Medical Registration Number (TNMC)
+                      <span className='mx-1 font-bold underline'>{doctor?.medicalRegNoTnmc}</span>
                     </div>
                   )}
                   {doctor?.languages && (
