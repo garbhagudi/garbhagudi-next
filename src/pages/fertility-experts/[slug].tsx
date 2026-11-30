@@ -196,8 +196,6 @@ const Doctor = ({ doctor, accordionSections }) => {
         <meta name='title' content={doctor?.metaTitle || defaultMetaTile} />
         <meta name='description' content={doctor?.bio?.text?.slice(0, 160)} />
 
-        {/* Ld+JSON Data */}
-
         <script
           type='application/ld+json'
           dangerouslySetInnerHTML={addDocJsonLd()}
