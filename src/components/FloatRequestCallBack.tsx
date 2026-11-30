@@ -22,7 +22,6 @@ const FloatRequestCallBack = () => {
         <p className='text-base font-bold'>Request Call Back</p>
       </div>
       <Dialog open={isOpen} as='div' className='relative z-[60] focus:outline-none' onClose={close}>
-        {/* Faded background */}
         <div
           className='fixed inset-0 bg-black/80 transition-opacity duration-300 ease-out'
           onClick={close}
