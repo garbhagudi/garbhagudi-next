@@ -5,13 +5,13 @@ import WebinarForm from './WebinarForm';
 const BANNER_ALT = 'Does Age Matter When Planning a Pregnancy? - Online Awareness Session';
 
 const LANDSCAPE = {
-  src: 'https://ap-south-1.graphassets.com/cmekvksn30ksu07o5fl5q801f/cmwncu0z855kv06pj9tnyl7yh',
+  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx5rhtqu2ift07o4gwc5p1fj',
   width: 3556,
   height: 1862,
 };
 
 const PORTRAIT = {
-  src: 'https://ap-south-1.graphassets.com/cmekvksn30ksu07o5fl5q801f/cmwncu0v555ko06pjkvw0ruig',
+  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx5rhtqu2ift07o4gwc5p1fj',
   width: 1429,
   height: 2000,
 };
