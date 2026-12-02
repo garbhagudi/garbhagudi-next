@@ -2716,7 +2716,7 @@ const nextConfig = {
       },
       {
         source: '/ivf-from-home',
-        destination: '/ivf/home',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2751,7 +2751,12 @@ const nextConfig = {
       },
       {
         source: '/ivf',
-        destination: '/ivf/home',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/ivf/home',
+        destination: '/',
         permanent: true,
       },
       {

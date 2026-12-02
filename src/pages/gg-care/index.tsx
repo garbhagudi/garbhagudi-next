@@ -3,7 +3,6 @@ import Head from 'next/head';
 import Hero from 'sections/gg-care/hero';
 import BreadCrumbs from 'components/breadcrumbs';
 import { generateBreadcrumbSchema } from 'lib/schema-utils';
-// Static imports so the #loc anchor in Contact exists in the server HTML and on client navigation
 import Video from 'sections/gg-care/workflow';
 import Stats from 'sections/gg-care/stats';
 import Contact from 'sections/gg-care/content';

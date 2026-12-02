@@ -125,8 +125,8 @@ export const contactData = {
     },
     {
       id: 4,
-      name: 'Partnership',
-      email: 'jayaram@garbhagudi.com',
+      name: 'Collaboration',
+      email: 'drgirish.bv@ggirhr.com',
     },
   ],
   locations: [

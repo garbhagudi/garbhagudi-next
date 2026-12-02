@@ -131,8 +131,8 @@ export const Contact = [
     icon: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8kwhwf3z9r07ple7jfk7np',
   },
   {
-    name: 'Partnership',
-    href: '/contact/partnership',
+    name: 'Collaboration',
+    href: '/contact/collaboration',
     icon: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8kwhy33z9v07pl4hh5l11s',
   },
 ];
