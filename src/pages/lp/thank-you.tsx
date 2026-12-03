@@ -13,10 +13,6 @@ function ThankYouPage() {
       <Head>
         <title>Thank You – GarbhaGudi IVF Centre</title>
         <meta name='robots' content='noindex, nofollow' key='robots' />
-        <link
-          href='https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap'
-          rel='stylesheet'
-        />
         <style dangerouslySetInnerHTML={{ __html: thankYouCss }} />
       </Head>
 

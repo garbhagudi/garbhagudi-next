@@ -56,8 +56,8 @@ const nav: {
 
 export default function ThankYouFooter() {
   return (
-    <footer className='relative z-10 bg-[#1e1210]'>
-      <div className='border-t border-[#c0452a]/[0.08] bg-white px-6 pb-8 pt-10 md:px-12 md:pb-12 md:pt-16'>
+    <footer className='relative z-10 bg-brandPurpleDark'>
+      <div className='border-t border-gg-100 bg-white px-6 pb-8 pt-10 md:px-12 md:pb-12 md:pt-16'>
         <div className='mx-auto grid max-w-[1140px] grid-cols-2 gap-8 md:grid-cols-4 md:gap-10'>
           {[
             { label: 'Treatments', items: nav.treatments },
@@ -66,7 +66,7 @@ export default function ThankYouFooter() {
             { label: 'Contact', items: nav.contact },
           ].map(({ label, items }) => (
             <div key={label}>
-              <h3 className='mb-4 text-[11px] font-bold uppercase tracking-[0.15em] text-[#c0452a]'>
+              <h3 className='mb-4 text-[11px] font-bold uppercase tracking-[0.15em] text-gg-600'>
                 {label}
               </h3>
               <ul className='m-0 list-none space-y-2.5 p-0'>
@@ -74,7 +74,7 @@ export default function ThankYouFooter() {
                   <li key={item.name}>
                     <a
                       href={item.href}
-                      className='text-[13px] text-[#7a5c52] no-underline transition-colors duration-200 hover:text-[#1e1210]'
+                      className='text-[13px] text-gray-600 no-underline transition-colors duration-200 hover:text-gg-600'
                     >
                       {item.name}
                     </a>
