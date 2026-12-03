@@ -16,7 +16,7 @@ export default function ThankYouWhatsAppStrip() {
             target='_blank'
             rel='noopener noreferrer'
           >
-            <WhatsAppIcon style={{ width: 24, height: 24, fill: '#25D366' }} />
+            <WhatsAppIcon style={{ width: 24, height: 24, fill: '#d62852' }} />
             Message Us on WhatsApp
           </a>
           <p className='whatsapp-hours'>Active Between 8 am – 10 pm</p>

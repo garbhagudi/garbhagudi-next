@@ -12,7 +12,7 @@ export default function ThankYouHero() {
       <div className='hero-inner'>
         <div className='hero-text'>
           <div className='badge'>
-            <LuPartyPopper size={18} color='#c0452a' /> Request Received Successfully
+            <LuPartyPopper size={18} color='var(--primary)' /> Request Received Successfully
           </div>
           <h1>
             Thank You for
@@ -56,7 +56,7 @@ export default function ThankYouHero() {
           />
           <div className='floating-card'>
             <div className='fc-icon'>
-              <LuBaby size={28} color='#c0452a' />
+              <LuBaby size={28} color='var(--primary)' />
             </div>
             <div className='fc-text'>
               <strong>10,000+ Babies Born</strong>
