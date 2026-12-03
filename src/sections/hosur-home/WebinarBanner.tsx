@@ -2,21 +2,19 @@ import { getImageProps } from 'next/image';
 import { useEffect, useRef } from 'react';
 import WebinarForm from './WebinarForm';
 
-const BANNER_ALT = 'Does Age Matter When Planning a Pregnancy? - Online Awareness Session';
+const BANNER_ALT = 'Pregnancy Planning: The Science Behind Fertility - Online Awareness Session';
 
 const LANDSCAPE = {
-  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx5rhtqu2ift07o4gwc5p1fj',
+  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx77upnd156107png66ac909',
   width: 3556,
   height: 1862,
 };
 
 const PORTRAIT = {
-  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx5rhtqu2ift07o4gwc5p1fj',
-  width: 1429,
+  src: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx5ri8592i2b06pfs9kagwfg',
+  width: 1601,
   height: 2000,
 };
-
-const PORTRAIT_DESKTOP_MEDIA = '(min-width: 1024px) and (max-aspect-ratio: 3/2)';
 
 const WebinarBannerImage = () => {
   const common = { alt: BANNER_ALT, priority: true, quality: 85, fetchPriority: 'high' as const };
@@ -26,18 +24,10 @@ const WebinarBannerImage = () => {
     sizes:
       '(min-width: 1280px) calc(100vw - 440px), (min-width: 1024px) calc(100vw - 400px), 100vw',
   });
-  const { props: portraitDesktop } = getImageProps({ ...common, ...PORTRAIT, sizes: '50vw' });
   const { props: portrait } = getImageProps({ ...common, ...PORTRAIT, sizes: '100vw' });
 
   return (
-    <picture>
-      <source
-        media={PORTRAIT_DESKTOP_MEDIA}
-        srcSet={portraitDesktop.srcSet}
-        sizes={portraitDesktop.sizes}
-        width={portraitDesktop.width}
-        height={portraitDesktop.height}
-      />
+    <picture className='w-full'>
       <source
         media='(min-width: 768px)'
         srcSet={landscape.srcSet}
@@ -45,10 +35,8 @@ const WebinarBannerImage = () => {
         width={landscape.width}
         height={landscape.height}
       />
-      <img
-        {...portrait}
-        className='h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:object-contain'
-      />
+      {/* eslint-disable-next-line jsx-a11y/alt-text -- alt comes from getImageProps */}
+      <img {...portrait} className='block h-auto w-full' />
     </picture>
   );
 };
@@ -73,9 +61,9 @@ const WebinarBanner = () => {
   return (
     <div
       ref={sectionRef}
-      className='grid min-h-[calc(100svh-var(--header-h,84px))] grid-cols-1 grid-rows-[auto_1fr] lg:min-h-[calc(100svh-var(--header-h,100px))] lg:grid-cols-[minmax(0,1fr)_400px] lg:grid-rows-[1fr] xl:min-h-[calc(100svh-var(--header-h,70px))] xl:grid-cols-[minmax(0,1fr)_440px]'
+      className='grid min-h-[calc(100svh-var(--header-h,84px))] grid-cols-1 grid-rows-[auto_1fr] lg:min-h-0 lg:grid-cols-[minmax(0,1fr)_400px] lg:grid-rows-[auto] xl:grid-cols-[minmax(0,1fr)_440px]'
     >
-      <div className='relative bg-white'>
+      <div className='flex items-center bg-white'>
         <WebinarBannerImage />
       </div>
       <div
