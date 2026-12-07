@@ -156,7 +156,7 @@ const IndexPage = ({ careers }) => {
                         quality={85}
                         src={items?.image?.url}
                         alt={items?.position}
-                        className='h-24 w-24 rounded-full object-cover'
+                        className='h-24 w-24 shrink-0 object-contain'
                         width={100}
                         height={100}
                         loading='lazy'
