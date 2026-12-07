@@ -13,14 +13,14 @@ const list = [
   'asthenozoospermia treatment',
 ];
 
-export default function RelatedSearches() {
+export default function RelatedSearches({ items = list }: { items?: string[] }) {
   return (
     <div className='mx-auto max-w-7xl'>
       <h2 className='py-8 text-center text-2xl font-bold text-[#363636] sm:text-3xl lg:py-14'>
         Related Searches
       </h2>
       <ul className='flex flex-wrap items-center justify-center gap-2 text-center'>
-        {list.map((item) => (
+        {items.map((item) => (
           <li
             key={item}
             className='cursor-default rounded-lg bg-brandPurple px-3 py-1.5 text-white hover:bg-brandPurpleDark'

@@ -112,6 +112,23 @@ const FIELDS = [
   },
 ];
 
+/* City pages only: the language support should call in (required dropdown) and
+ * when the couple could visit the centre (optional, shown as tabs). `name`s are
+ * Zoho's defaults for a form's first and second dropdowns — match them to the
+ * real fields when the city forms are created in Zoho (see campaigns.ts). */
+const LANGUAGE_FIELD = {
+  key: 'language',
+  name: 'Dropdown',
+  idBase: 'Dropdown',
+  label: 'Language',
+  options: ['Kannada', 'Hindi', 'English', 'Tamil', 'Telugu'],
+};
+const VISIT_FIELD = {
+  name: 'Dropdown1',
+  label: 'Visit',
+  options: ['Today', 'Tomorrow', 'Next week'],
+};
+
 /** Query string plus any `?…` segment inside the hash (some trackers misplace params after `#`). */
 function getMarketingSearchParams() {
   const merged = new URLSearchParams(window.location.search);
@@ -229,6 +246,8 @@ export default function ZohoLeadForm({ campaign }: { campaign: Campaign }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [hidden, setHidden] = useState(INITIAL_HIDDEN_STATE);
+  // City pages' optional "Visit" tabs; '' = none chosen.
+  const [visit, setVisit] = useState('');
   // Empty until the campaign's Zoho form is created (see campaigns.ts).
   const actionUrl = campaign.zohoFormActionUrl;
 
@@ -271,8 +290,11 @@ export default function ZohoLeadForm({ campaign }: { campaign: Campaign }) {
       email: (field('Email')?.value ?? '').trim(),
     };
     const next = validateConsultationForm(values);
+    if (campaign.city && !field(LANGUAGE_FIELD.name)?.value) {
+      next[LANGUAGE_FIELD.key] = 'Please choose your preferred language.';
+    }
     setErrors(next);
-    const firstInvalid = FIELDS.find((f) => next[f.key]);
+    const firstInvalid = [...FIELDS, LANGUAGE_FIELD].find((f) => next[f.key]);
     if (firstInvalid) {
       const el = document.getElementById(`${firstInvalid.idBase}-${suffix}`);
       el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -317,9 +339,17 @@ export default function ZohoLeadForm({ campaign }: { campaign: Campaign }) {
           <input key={name} type='hidden' name={name} value={hidden[key]} />
         ))}
 
-        <div className='pb-4 pt-4 text-center font-[B612] text-xl font-bold text-white lg:text-2xl'>
+        <div
+          className={`${campaign.city ? 'pt-4' : 'pb-4 pt-4'} text-center font-[B612] text-xl font-bold text-white lg:text-2xl`}
+        >
           {TITLE}
         </div>
+        {/* City pages only; the ad-channel pages keep dash's original heading. */}
+        {campaign.city && (
+          <p className='pb-4 pt-1 text-center text-sm font-medium text-white/90 lg:text-base'>
+            Call back within 15 minutes.
+          </p>
+        )}
 
         <div className='mx-auto flex flex-col space-y-5 px-3'>
           {FIELDS.map(({ key, idBase, label, zoho, ...input }) => (
@@ -343,6 +373,70 @@ export default function ZohoLeadForm({ campaign }: { campaign: Campaign }) {
               ) : null}
             </div>
           ))}
+          {campaign.city && (
+            <>
+              <div className='relative mx-auto w-full max-w-sm'>
+                <label
+                  htmlFor={`${LANGUAGE_FIELD.idBase}-${suffix}`}
+                  className='flex items-center justify-start'
+                >
+                  <span className={bannerLabelPill}>{LANGUAGE_FIELD.label}</span>
+                  <select
+                    id={`${LANGUAGE_FIELD.idBase}-${suffix}`}
+                    name={LANGUAGE_FIELD.name}
+                    defaultValue=''
+                    className={`${bannerInput} h-[34px]`}
+                    aria-invalid={errors.language ? 'true' : 'false'}
+                    onChange={() => clearFieldError(LANGUAGE_FIELD.key)}
+                  >
+                    <option value='' disabled>
+                      Preferred language
+                    </option>
+                    {LANGUAGE_FIELD.options.map((option) => (
+                      <option key={option} value={option}>
+                        {option}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                {errors.language ? (
+                  <p role='alert' className='mt-1 text-sm text-red-200'>
+                    {errors.language}
+                  </p>
+                ) : null}
+              </div>
+
+              {/* Visit as tabs: native radios (arrow keys, posted with the form)
+               * styled as segments. Optional, so clicking the chosen tab clears it. */}
+              <div
+                role='radiogroup'
+                aria-label='When can you visit the centre? (optional)'
+                className='relative mx-auto flex w-full max-w-sm items-center justify-start'
+              >
+                <span className={bannerLabelPill}>{VISIT_FIELD.label}</span>
+                <div className='flex w-full gap-0.5 rounded-ee-full rounded-se-full bg-white/95 p-0.5'>
+                  {VISIT_FIELD.options.map((option, index) => (
+                    <label key={option} className='flex-1 cursor-pointer'>
+                      <input
+                        type='radio'
+                        name={VISIT_FIELD.name}
+                        value={option}
+                        checked={visit === option}
+                        readOnly
+                        onClick={() => setVisit(visit === option ? '' : option)}
+                        className='peer sr-only'
+                      />
+                      <span
+                        className={`${index === VISIT_FIELD.options.length - 1 ? 'rounded-e-full rounded-s-md' : 'rounded-md'} block whitespace-nowrap py-1 text-center text-sm text-[#363636] transition-colors hover:bg-pink-50 peer-checked:bg-brandPink peer-checked:font-semibold peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-brandPink`}
+                      >
+                        {option}
+                      </span>
+                    </label>
+                  ))}
+                </div>
+              </div>
+            </>
+          )}
         </div>
 
         <div className='mb-6 mt-6 flex items-center justify-center space-x-4'>

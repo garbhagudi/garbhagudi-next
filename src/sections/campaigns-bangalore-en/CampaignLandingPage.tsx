@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Head from 'next/head';
 import Script from 'next/script';
 import dynamic from 'next/dynamic';
@@ -9,11 +9,13 @@ import Header from 'sections/campaigns-bangalore-en/Header';
 import Banner from 'sections/campaigns-bangalore-en/Banner';
 import Footer from 'sections/campaigns-bangalore-en/Footer';
 import { captureGclid } from 'sections/campaigns-bangalore-en/zohoLeadPayload';
-import type { Campaign } from 'sections/campaigns-bangalore-en/campaigns';
+import { CITIES, type Campaign } from 'sections/campaigns-bangalore-en/campaigns';
+import type { CityDoctor } from 'sections/campaigns-bangalore-en/cityDoctors';
+import { getCityFaq, getCityRelatedSearches } from 'sections/campaigns-city-en/cityCopy';
 
 /* Port of the dash-ivf-next home page (garbhagudi-ivf.com), shared by the
- * four ad-channel routes under pages/campaigns/in/en (see campaigns.ts). Same
- * section order and progressive reveal as dash. */
+ * ad-channel and per-city routes under pages/campaigns/in/en (see
+ * campaigns.ts). Same section order and progressive reveal as dash. */
 const OtherServices = dynamic(() => import('sections/campaigns-bangalore-en/OtherServices'), {
   ssr: false,
 });
@@ -31,6 +33,21 @@ const Testimonials = dynamic(() => import('sections/campaigns-bangalore-en/Testi
 const RelatedSearches = dynamic(() => import('sections/campaigns-bangalore-en/RelatedSearches'), {
   ssr: false,
 });
+/* City pages swap these two for versions without "best"/success-rate claims. */
+const CityOtherServices = dynamic(() => import('sections/campaigns-city-en/OtherServices'), {
+  ssr: false,
+});
+const CityTreatmentOptions = dynamic(() => import('sections/campaigns-city-en/TreatmentOptions'), {
+  ssr: false,
+});
+
+/* Doctor "Book Appointment" CTAs lead to the banner's lead form. */
+function scrollToLeadForm() {
+  const form = document.querySelector('[data-gg-zoho-html-form]');
+  // Focus before scrolling: Chrome cancels an in-progress smooth scroll on focus.
+  form?.querySelector<HTMLInputElement>('input:not([type=hidden])')?.focus({ preventScroll: true });
+  form?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
 
 /* dash applies DM Sans from its _app; scoped to this page here. `.className`
  * on the root div wins over RootLayout's fonts by inheritance proximity. */
@@ -47,19 +64,56 @@ const DESCRIPTION =
 const OG_IMAGE =
   'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8v87qr57nu07plks7j7nzs';
 
-const lazyComponents = [
-  { key: 'other-services', component: <OtherServices /> },
-  { key: 'treatment-options', component: <TreatmentOptions branch='GarbhaGudi IVF Centre' /> },
-  { key: 'team-section', component: <TeamSection /> },
-  { key: 'video', component: <Video /> },
-  { key: 'faq', component: <Faq /> },
-  { key: 'testimonials', component: <Testimonials /> },
-  { key: 'related-searches', component: <RelatedSearches /> },
-];
-
-export default function CampaignLandingPage({ campaign }: { campaign: Campaign }) {
+export default function CampaignLandingPage({
+  campaign,
+  doctors,
+}: {
+  campaign: Campaign;
+  /* City pages only: that city's branch doctors from getStaticProps. */
+  doctors?: CityDoctor[];
+}) {
   const router = useRouter();
   const pageUrl = `https://www.garbhagudi.com${campaign.path}`;
+  const city = campaign.city && CITIES[campaign.city].name;
+  const title = city ? `IVF Centre in ${city} | GarbhaGudi IVF Centre` : TITLE;
+  const description = city
+    ? `GarbhaGudi IVF Centre in ${city}: experienced fertility specialists, advanced IVF technology and personalised care. Book a free consultation today.`
+    : DESCRIPTION;
+
+  /* Ad-channel pages render dash's sections as ported; city pages pass their
+   * own copy (campaigns-city-en) and CMS doctors with Book Appointment CTAs. */
+  const lazyComponents = useMemo(
+    () =>
+      city
+        ? [
+            { key: 'other-services', component: <CityOtherServices city={city} /> },
+            { key: 'treatment-options', component: <CityTreatmentOptions /> },
+            {
+              key: 'team-section',
+              component: <TeamSection doctors={doctors} onBookAppointment={scrollToLeadForm} />,
+            },
+            { key: 'video', component: <Video heading={`Most Trusted IVF Clinic in ${city}`} /> },
+            { key: 'faq', component: <Faq items={getCityFaq(city)} /> },
+            { key: 'testimonials', component: <Testimonials /> },
+            {
+              key: 'related-searches',
+              component: <RelatedSearches items={getCityRelatedSearches(city)} />,
+            },
+          ]
+        : [
+            { key: 'other-services', component: <OtherServices /> },
+            {
+              key: 'treatment-options',
+              component: <TreatmentOptions branch='GarbhaGudi IVF Centre' />,
+            },
+            { key: 'team-section', component: <TeamSection /> },
+            { key: 'video', component: <Video /> },
+            { key: 'faq', component: <Faq /> },
+            { key: 'testimonials', component: <Testimonials /> },
+            { key: 'related-searches', component: <RelatedSearches /> },
+          ],
+    [city, doctors]
+  );
 
   /* dash's _app does both of these site-wide; the Zoho UTM tracker script is
    * loaded below. The lead form reads the gclid this persists. */
@@ -82,15 +136,15 @@ export default function CampaignLandingPage({ campaign }: { campaign: Campaign }
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [visibleIndex]);
+  }, [visibleIndex, lazyComponents.length]);
 
   return (
     <div className={`${dmSans.className} bg-white leading-normal text-[#343D48]`}>
       <Head>
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>{TITLE}</title>
-        <meta name='title' content={TITLE} />
-        <meta name='description' content={DESCRIPTION} />
+        <title>{title}</title>
+        <meta name='title' content={title} />
+        <meta name='description' content={description} />
         {/* Ads LP — keep out of search results; `key` overrides the global
          * index directive from _app. */}
         <meta name='robots' content='noindex, nofollow' key='robots' />
@@ -101,18 +155,18 @@ export default function CampaignLandingPage({ campaign }: { campaign: Campaign }
         <link rel='alternate' href={pageUrl} hrefLang='x-default' />
 
         {/* Open Graph / Facebook */}
-        <meta property='og:title' content={TITLE} />
+        <meta property='og:title' content={title} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content={pageUrl} />
-        <meta property='og:description' content={DESCRIPTION} />
+        <meta property='og:description' content={description} />
         <meta property='og:type' content='website' />
         <meta property='og:image' content={OG_IMAGE} />
 
         {/* Twitter */}
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={TITLE} />
-        <meta name='twitter:description' content={DESCRIPTION} />
+        <meta name='twitter:title' content={title} />
+        <meta name='twitter:description' content={description} />
         <meta name='twitter:image' content={OG_IMAGE} />
       </Head>
 

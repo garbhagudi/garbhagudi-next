@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-const treatmentOptionsData = [
+export const treatmentOptionsData = [
   {
     id: 1,
     treatment: 'IVF Treatment',
@@ -51,14 +51,20 @@ const treatmentOptionsData = [
   },
 ];
 
-export default function TreatmentOptions({ branch }: { branch: string }) {
+export default function TreatmentOptions({
+  branch,
+  items = treatmentOptionsData,
+}: {
+  branch: string;
+  items?: typeof treatmentOptionsData;
+}) {
   return (
     <div className='container mx-auto lg:max-w-7xl'>
       <h2 className='px-2 pb-16 text-center text-2xl font-bold text-[#363636] sm:text-3xl lg:pb-20'>
         Infertility Treatment Options at {branch}
       </h2>
       <div className='grid grid-cols-2 gap-x-3 gap-y-16 px-2 pb-10 lg:grid-cols-4 lg:gap-16 lg:pb-16'>
-        {treatmentOptionsData.map((item) => (
+        {items.map((item) => (
           <div
             key={item.id}
             className='flex flex-col items-center justify-between rounded-2xl border border-brandPink4 transition-all duration-300 hover:-translate-y-2 hover:bg-pink-50 hover:shadow-2xl'

@@ -1,9 +1,26 @@
-export type Campaign = {
-  path: string;
-  zohoFormActionUrl: string;
+/* City landing pages list only the doctors attached to that city's Hygraph
+ * branches (see cityDoctors.ts). Bangalore is "every branch except the other
+ * cities" so a newly added Bangalore branch is picked up without a code change. */
+export const CITIES = {
+  bangalore: { name: 'Bangalore', branchWhere: { slug_not_in: ['davanagere', 'hosur'] } },
+  davangere: { name: 'Davangere', branchWhere: { slug_in: ['davanagere'] } },
+  hosur: { name: 'Hosur', branchWhere: { slug_in: ['hosur'] } },
 };
 
-export const CAMPAIGNS: Record<'search' | 'pmax' | 'dgen' | 'meta', Campaign> = {
+export type CityKey = keyof typeof CITIES;
+
+export type Campaign = {
+  path: string;
+  // Empty until the campaign's Zoho form is created: the form validates but posts nowhere.
+  zohoFormActionUrl: string;
+  // Set for the per-city pages; the ad-channel pages keep the Bangalore copy and static doctor list.
+  city?: CityKey;
+};
+
+export const CAMPAIGNS: Record<
+  'search' | 'pmax' | 'dgen' | 'meta' | 'centreBangalore' | 'centreDavangere' | 'centreHosur',
+  Campaign
+> = {
   search: {
     path: '/campaigns/in/en/ivf-treatment-bangalore',
     zohoFormActionUrl:
@@ -23,6 +40,21 @@ export const CAMPAIGNS: Record<'search' | 'pmax' | 'dgen' | 'meta', Campaign> = 
     path: '/campaigns/in/en/ivf-meta',
     zohoFormActionUrl:
       'https://forms.zohopublic.com/GarbhaGudiIVFCentre/form/Meta/formperma/cZbAJGK1NYKHzpATWr4IJSJ85pqDZgSoq4peoeAZknU/htmlRecords/submit',
+  },
+  centreBangalore: {
+    path: '/campaigns/in/en/ivf-centre-bangalore',
+    zohoFormActionUrl: '',
+    city: 'bangalore',
+  },
+  centreDavangere: {
+    path: '/campaigns/in/en/ivf-centre-davangere',
+    zohoFormActionUrl: '',
+    city: 'davangere',
+  },
+  centreHosur: {
+    path: '/campaigns/in/en/ivf-centre-hosur',
+    zohoFormActionUrl: '',
+    city: 'hosur',
   },
 };
 

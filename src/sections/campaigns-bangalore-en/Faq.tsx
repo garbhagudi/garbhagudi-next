@@ -24,7 +24,7 @@ function AccordionItem({ title, children, isActive, onOpen }) {
   );
 }
 
-export default function Faq() {
+export default function Faq({ items = faqData }: { items?: typeof faqData }) {
   const [activeIndex, setActiveIndex] = useState(1);
   return (
     <div className='bg-fuchsia-50'>
@@ -33,7 +33,7 @@ export default function Faq() {
       </h2>
       <div className='px-3 pb-10 lg:pb-16'>
         <div className='mx-auto mt-10 flex max-w-6xl flex-col justify-center'>
-          {faqData.map((item) => (
+          {items.map((item) => (
             <AccordionItem
               title={item.Question}
               key={item.id}

@@ -99,8 +99,9 @@ export default function Banner({ campaign }: { campaign: Campaign }) {
         </div>
       </div>
       <div className='mx-auto mb-3 flex w-full flex-col justify-center rounded-md bg-brandPurpleDark p-2 px-5 font-semibold text-white shadow-sm md:bg-gg-500 md:px-4'>
+        {/* City pages make no "best" claims. */}
         <h1 className='w-full text-center text-base'>
-          Best IVF & Fertility Clinic - Affordable IVF Treatment
+          {campaign.city ? '' : 'Best '}IVF & Fertility Clinic - Affordable IVF Treatment
         </h1>
       </div>
     </div>

@@ -6,12 +6,16 @@ import { MdOutlineSwipeLeft } from 'react-icons/md';
 
 import { featuredCarouselVideoIds } from 'sections/campaigns-bangalore-en/testimonialVideos';
 
-export default function Video() {
+export default function Video({
+  heading = 'Most Trusted IVF Clinic in Bangalore',
+}: {
+  heading?: string;
+}) {
   return (
     <div className='bg-brandPurple'>
       <div className='mx-auto max-w-7xl py-8'>
         <h3 className='flex items-center justify-center text-center text-2xl font-bold text-white sm:text-3xl lg:text-4xl'>
-          Most Trusted IVF Clinic in Bangalore
+          {heading}
         </h3>
         <div className='mx-auto flex max-w-7xl flex-row items-center justify-center px-3 sm:px-0'>
           <Carousel

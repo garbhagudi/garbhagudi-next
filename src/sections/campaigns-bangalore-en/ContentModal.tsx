@@ -4,14 +4,21 @@ import { HiX } from 'react-icons/hi';
 
 /* Doctor bio dialog. Controlled by TeamSection, which renders one instance for
  * every slide; `doctor` stays set while closing so the leave transition still
- * shows the content. */
-export default function ContentModal({ doctor, open, onClose }) {
+ * shows the content. City pages pass `onBookAppointment`, which replaces the
+ * footer's Close button with a Book Appointment CTA (the X still closes). */
+export default function ContentModal({
+  doctor,
+  open,
+  onClose,
+  onBookAppointment = undefined,
+  afterLeave = undefined,
+}) {
   const closeModal = onClose;
   const heading = doctor?.name;
   const content = doctor?.bio?.raw?.children;
 
   return (
-    <Transition appear show={open} as='div'>
+    <Transition appear show={open} as='div' afterLeave={afterLeave}>
       <Dialog as='div' className='relative z-[100]' onClose={closeModal}>
         <TransitionChild
           as='div'
@@ -67,10 +74,10 @@ export default function ContentModal({ doctor, open, onClose }) {
               <div className='shrink-0 border-t border-brandPink5 bg-gradient-to-r from-brandPink5/40 to-purple-100/50 px-4 py-4 sm:px-6'>
                 <button
                   type='button'
-                  onClick={closeModal}
+                  onClick={onBookAppointment ?? closeModal}
                   className='w-full rounded-xl bg-brandPink py-3.5 text-center text-sm font-bold text-white shadow-md shadow-brandPink/30 transition hover:bg-brandPink2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brandPurpleDark'
                 >
-                  Close
+                  {onBookAppointment ? 'Book Appointment' : 'Close'}
                 </button>
               </div>
             </DialogPanel>
