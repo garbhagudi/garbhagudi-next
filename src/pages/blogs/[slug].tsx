@@ -9,6 +9,7 @@ import { Button, Dialog, DialogPanel, DialogTitle } from '@headlessui/react';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import baseRichTextRenderers from 'components/richTextRenderers';
+import zeroTrafficBlogRedirects from 'data/zero-traffic-blog-redirects.mjs';
 const Error = dynamic(() => import('next/error'));
 const BlogFooter = dynamic(() => import('components/blogFooter'), { ssr: false });
 const Share = dynamic(() => import('components/share'), { ssr: false });
@@ -84,6 +85,15 @@ export const getStaticProps = async ({ params }) => {
     // Return a 404 if no blogs are found
     return {
       notFound: true,
+    };
+  }
+
+  if (zeroTrafficBlogRedirects.includes(`/blogs/${slug.toLowerCase()}`)) {
+    return {
+      redirect: {
+        destination: '/',
+        permanent: true,
+      },
     };
   }
 

@@ -1,6 +1,4 @@
 // @ts-check
-import zeroTrafficBlogRedirects from './src/data/zero-traffic-blog-redirects.mjs';
-
 /** @type {import('next').NextConfig} */
 
 const nextConfig = {
@@ -3150,11 +3148,6 @@ const nextConfig = {
         destination: '/solutions/varicocele-treatment-in-bangalore',
         permanent: true,
       },
-      ...zeroTrafficBlogRedirects.map((source) => ({
-        source,
-        destination: '/',
-        permanent: true,
-      })),
     ];
   },
 };
