@@ -415,12 +415,12 @@ const nextConfig = {
       },
       {
         source: '/fertility-tests-for-men',
-        destination: '/blogs/fertility-tests-for-men-2',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/fertility-tests-for-men-2',
-        destination: '/blogs/fertility-tests-for-men-2',
+        destination: '/',
         permanent: true,
       },
       {
@@ -430,7 +430,7 @@ const nextConfig = {
       },
       {
         source: '/heres-how-you-can-maximize-your-ivf-success-rate',
-        destination: '/blogs/how-to-make-ivf-successful-the-first-time',
+        destination: '/',
         permanent: true,
       },
       {
@@ -535,7 +535,7 @@ const nextConfig = {
       },
       {
         source: '/diet-in-infertility',
-        destination: '/blogs/diet-in-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -590,12 +590,12 @@ const nextConfig = {
       },
       {
         source: '/endometriosis',
-        destination: '/blogs/endometriosis-an-introduction',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/endometriosis-surgical-management',
-        destination: '/blogs/endometriosis-an-introduction',
+        destination: '/',
         permanent: true,
       },
       {
@@ -625,7 +625,7 @@ const nextConfig = {
       },
       {
         source: '/fertility-tests-for-women',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
@@ -657,12 +657,12 @@ const nextConfig = {
       },
       {
         source: '/genital-tuberculosis-infertilty',
-        destination: '/blogs/genital-tuberculosis-and-infertilty',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/how-to-conceive-if-you-have-pcos',
-        destination: '/blogs/getting-pregnant-with-pcos',
+        destination: '/',
         permanent: true,
       },
       {
@@ -672,7 +672,7 @@ const nextConfig = {
       },
       {
         source: '/improve-fertility-pcos-women',
-        destination: '/blogs/how-to-improve-fertility-in-pcos-women',
+        destination: '/',
         permanent: true,
       },
       {
@@ -682,12 +682,12 @@ const nextConfig = {
       },
       {
         source: '/infertility/symptoms-',
-        destination: '/blogs/an-overview-of-infertility-symptoms-and-causes',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/infertility/symptoms-and-causes',
-        destination: '/blogs/an-overview-of-infertility-symptoms-and-causes',
+        destination: '/',
         permanent: true,
       },
       {
@@ -702,18 +702,17 @@ const nextConfig = {
       },
       {
         source: '/know-when-icsi-or-ivf-is-preferred-in-infertility-treatment',
-        destination: '/blogs/is-icsi-or-ivf-preferred-in-infertility-treatment',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/lifestyle-modifications-male-infertility-treatment',
-        destination:
-          '/blogs/why-lifestyle-changes-are-crucial-for-couples-undergoing-fertility-treatments',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/male-infertility-azoospermia-case-study-by-dr-chaithra-s-k',
-        destination: '/blogs/what-is-azoospermia-what-are-the-treatment-options',
+        destination: '/',
         permanent: true,
       },
       {
@@ -733,7 +732,7 @@ const nextConfig = {
       },
       {
         source: '/ovulation-disorders-and-infertility',
-        destination: '/blogs/ovulation-disorders-and-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -748,17 +747,17 @@ const nextConfig = {
       },
       {
         source: '/pcos-healthy-diet-tips',
-        destination: '/blogs/decoding-pcos-revealing-foods-to-avoid-for-better-health',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/pregnancy-male-infertility',
-        destination: '/blogs/pregnancy-and-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/six-major-causes-of-male-infertility',
-        destination: '/blogs/six-major-causes-of-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -768,12 +767,12 @@ const nextConfig = {
       },
       {
         source: '/strict-covid-19-',
-        destination: '/blogs/covid-19-and-its-impact-on-infertility-treatment',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/strict-covid-19-guidelines-followed-across-all-our-centres',
-        destination: '/blogs/covid-19-and-its-impact-on-infertility-treatment',
+        destination: '/',
         permanent: true,
       },
       {
@@ -784,7 +783,7 @@ const nextConfig = {
       },
       {
         source: '/surgical-management-endometriosis',
-        destination: '/blogs/laparoscopy-for-endometriosis-how-it-can-improve-fertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -799,12 +798,12 @@ const nextConfig = {
       },
       {
         source: '/tag/diet-plan',
-        destination: '/blogs/nutrition-for-ivf',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/tag/endometriosis',
-        destination: '/blogs/endometriosis',
+        destination: '/',
         permanent: true,
       },
       {
@@ -829,7 +828,7 @@ const nextConfig = {
       },
       {
         source: '/tag/pregnancy',
-        destination: '/blogs/pregnancies-and-miscarriages',
+        destination: '/',
         permanent: true,
       },
       {
@@ -839,7 +838,7 @@ const nextConfig = {
       },
       {
         source: '/the-journey-of-divinity-from-an-idea-to-reality',
-        destination: '/blogs/the-journey-of-divinity-from-an-idea-to-reality',
+        destination: '/',
         permanent: true,
       },
       {
@@ -854,32 +853,32 @@ const nextConfig = {
       },
       {
         source: '/what-is-endometriosis-and-why-it-causes-infertility',
-        destination: '/blogs/what-is-endometriosis-and-why-it-causes-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/what-is-infertility',
-        destination: '/blogs/what-is-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/what-is-iui-intrauterine-',
-        destination: '/blogs/what-is-iui-intrauterine-insemination',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/what-is-iui-intrauterine-insemination',
-        destination: '/blogs/what-is-iui-intrauterine-insemination',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/womens-fertility',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/womens-fertility-health',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
@@ -954,7 +953,7 @@ const nextConfig = {
       },
       {
         source: '/blogs/understanding-menopause-a-natural-biological-process',
-        destination: '/blogs/can-a-women-get-pregnant-after-menopause',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1054,7 +1053,7 @@ const nextConfig = {
       },
       {
         source: '/blogs/infertility-awareness-why-education-matters',
-        destination: '/blogs/breaking-the-taboo-around-infertility-stories-of-strength',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1140,12 +1139,12 @@ const nextConfig = {
       },
       {
         source: '/fertility-tests-for-men/',
-        destination: '/blogs/fertility-tests-for-men-2',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/fertility-tests-for-men-2/',
-        destination: '/blogs/fertility-tests-for-men-2',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1170,7 +1169,7 @@ const nextConfig = {
       },
       {
         source: '/sperms-male-infertility/',
-        destination: '/blogs/sperms-and-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1190,7 +1189,7 @@ const nextConfig = {
       },
       {
         source: '/what-is-ivf/',
-        destination: '/blogs/what-is-ivf',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1270,7 +1269,7 @@ const nextConfig = {
       },
       {
         source: '/blogs/what-made',
-        destination: '/blogs/what-made-you-get-out-of-shape',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1345,12 +1344,12 @@ const nextConfig = {
       },
       {
         source: '/diabetes-and-infertility-2',
-        destination: '/blogs/diabetes-and-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/diet-in-infertility/',
-        destination: '/blogs/diet-in-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1385,7 +1384,7 @@ const nextConfig = {
       },
       {
         source: '/effect-endometriosis-fertility',
-        destination: '/blogs/effect-of-endometriosis-on-fertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1400,7 +1399,7 @@ const nextConfig = {
       },
       {
         source: '/endometriosis',
-        destination: '/blogs/endometriosis',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1435,7 +1434,7 @@ const nextConfig = {
       },
       {
         source: '/fertility-tests-for-women/',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1455,7 +1454,7 @@ const nextConfig = {
       },
       {
         source: '/genital-tuberculosis-infertilty',
-        destination: '/blogs/genital-tuberculosis-and-infertilty',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1510,7 +1509,7 @@ const nextConfig = {
       },
       {
         source: '/pregnancy-male-infertility/',
-        destination: '/blogs/pregnancy-and-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1550,7 +1549,7 @@ const nextConfig = {
       },
       {
         source: '/tag/pregnancy',
-        destination: '/blogs/pregnancies-and-miscarriages',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1585,12 +1584,12 @@ const nextConfig = {
       },
       {
         source: '/what-is-infertility/',
-        destination: '/blogs/what-is-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/what-is-iui-intrauterine-insemination/',
-        destination: '/blogs/what-is-iui-intrauterine-insemination',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1600,17 +1599,17 @@ const nextConfig = {
       },
       {
         source: '/womens-fertility',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/womens-fertility-health',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/youve-been-diagnosed-with-unexplained-infertility-what-next/',
-        destination: '/blogs/unexplained-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1620,7 +1619,7 @@ const nextConfig = {
       },
       {
         source: '/what-is-iui-',
-        destination: '/blogs/what-is-iui-intrauterine-insemination',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1641,7 +1640,7 @@ const nextConfig = {
       {
         source: '/topic-pelvic-infections-infertility-sub-topic-complications-treatment/',
 
-        destination: '/blogs/common-infections-of-pelvis-leading-onto-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1661,7 +1660,7 @@ const nextConfig = {
       },
       {
         source: '/tag/fertility-test',
-        destination: '/blogs/fertility-tests-for-women',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1686,8 +1685,7 @@ const nextConfig = {
       },
       {
         source: '/role-of-ultra-sound-in-infertility',
-        destination:
-          '/blogs/the-role-of-advanced-ultrasound-techniques-in-detecting-fertility-issues',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1732,22 +1730,22 @@ const nextConfig = {
       },
       {
         source: '/infertility-men-women-common-causes',
-        destination: '/blogs/causes-of-male-and-female-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/infertility/departments-and-specialties',
-        destination: '/blogs/what-is-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/infertility/departments',
-        destination: '/blogs/what-is-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/how-to-choose-a-fertility-center',
-        destination: '/blogs/how-to-choose-a-fertility-center',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1792,7 +1790,7 @@ const nextConfig = {
       },
       {
         source: '/effect-endometriosis-fertility',
-        destination: '/blogs/effect-of-endometriosis-on-fertility',
+        destination: '/',
         permanent: true,
       },
 
@@ -1863,7 +1861,7 @@ const nextConfig = {
       },
       {
         source: '/causes-and-risk-factors-of-poor-ovarian-reserve',
-        destination: '/blogs/causes-and-risk-factors-of-poor-ovarian-reserve',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1923,28 +1921,28 @@ const nextConfig = {
       },
       {
         source: '/blogs/sperm-bank-and-legal-aspects-all-you-need-to-know',
-        destination: '/blogs/the-future-of-sperm-and-egg-banking-in-ivf-treatments',
+        destination: '/',
         permanent: true,
       },
 
       {
         source: '/what-is-ivf',
-        destination: '/blogs/what-is-ivf',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/sperms-male-infertility',
-        destination: '/blogs/sperms-and-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/signs-of-infertility-in-young-women',
-        destination: '/blogs/signs-of-infertility-in-young-women',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/pgs-testing',
-        destination: '/blogs/what-are-pgd-and-pgs',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1959,12 +1957,12 @@ const nextConfig = {
       },
       {
         source: '/is-infertility-a-womans-problem',
-        destination: '/blogs/intracytoplasmic-sperm-injection-icsi-when-is-it-recommended',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/intracytoplasmic-sperm-injection',
-        destination: '/blogs/intracytoplasmic-sperm-injection-icsi-when-is-it-recommended',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1980,7 +1978,7 @@ const nextConfig = {
       },
       {
         source: '/fallopian-tube-blockage-symptoms',
-        destination: '/blogs/blocked-fallopian-tubes-and-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1996,7 +1994,7 @@ const nextConfig = {
 
       {
         source: '/blogs/what-is-ivf-how-does-it-work',
-        destination: '/blogs/what-is-ivf',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2796,7 +2794,7 @@ const nextConfig = {
       },
       {
         source: '/stress-in-infertility',
-        destination: '/blogs/stress-in-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2836,7 +2834,7 @@ const nextConfig = {
       },
       {
         source: '/what-is-icsi',
-        destination: '/blogs/what-is-icsi',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2917,7 +2915,7 @@ const nextConfig = {
       },
       {
         source: '/can-depression-cause-infertility',
-        destination: '/blogs/can-depression-cause-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2962,12 +2960,12 @@ const nextConfig = {
       },
       {
         source: '/thyroid-and-fertility-2',
-        destination: '/blogs/thyroid-and-fertility',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/thyroid-and-fertility',
-        destination: '/blogs/thyroid-and-fertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -2987,12 +2985,12 @@ const nextConfig = {
       },
       {
         source: '/success-of-fertility-treatments',
-        destination: '/blogs/success-of-fertility-treatments',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/sperm-donation-center-in-bangalore',
-        destination: '/blogs/sperms-and-male-infertility',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3012,7 +3010,7 @@ const nextConfig = {
       },
       {
         source: '/safe-parenthood-donor-insemination',
-        destination: '/blogs/best-option-for-parenthood-ivf-or-iui',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3042,12 +3040,12 @@ const nextConfig = {
       },
       {
         source: '/repeated-miscarriage',
-        destination: '/blogs/repeated-miscarriage',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/repeated-ivf-failure-happen',
-        destination: '/blogs/why-does-repeated-ivf-failure-happen',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3062,7 +3060,7 @@ const nextConfig = {
       },
       {
         source: '/premature-ovarian-failure-or-primary-ovarian-insufficiency-pof-or-poi',
-        destination: '/blogs/premature-ovarian-failure-or-primary-ovarian-insufficiency-pof-or-poi',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3082,7 +3080,7 @@ const nextConfig = {
       },
       {
         source: '/pelvic-infections-and-infertility',
-        destination: '/blogs/pelvic-infections-and-infertility',
+        destination: '/',
         permanent: true,
       },
       {
