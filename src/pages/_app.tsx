@@ -19,9 +19,9 @@ const Loading = dynamic(() => import('components/Loading'), { ssr: true });
 const FloatPhone = dynamic(() => import('components/FloatPhone'), { ssr: false });
 const FloatPhoneRound = dynamic(() => import('components/FloatPhoneRound'), { ssr: false });
 const FloatWhatsappPill = dynamic(() => import('components/FloatWhatsappPill'), { ssr: false });
-const FloatRequestCallBack = dynamic(() => import('components/FloatRequestCallBack'), {
-  ssr: false,
-});
+// const FloatRequestCallBack = dynamic(() => import('components/FloatRequestCallBack'), {
+//   ssr: false,
+// });
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter();
@@ -37,49 +37,23 @@ function MyApp({ Component, pageProps }) {
   ];
 
   const iuiTreatmentPage = router.pathname === '/treatments/iui-treatment-in-bangalore';
-  // const ivfHomePage = router.pathname === '/ivf/home';
-  // const isParipoornaPage = router.pathname === '/features/paripoorna';
-  // const isYogaGuidePage = router.pathname === '/yoga/guide';
-  /* Pages (e.g. campaign LPs) opt out of nav/footer by setting `Page.hideChrome = true`.
-   * (The floating CTAs and SalesIQ bot are no longer gated by this — see below — only Nav/Footer are.) */
   const hideChrome = Component.hideChrome === true;
   /* Pages with their own call/booking header can drop the mobile FloatPhone bar with `Page.hideFloatPhone = true`. */
   const hideFloatPhone = Component.hideFloatPhone === true;
-  /* Pages with their own lead form up top can drop the side "Request Call Back" tab with `Page.hideRequestCallBack = true`. */
-  const hideRequestCallBack = Component.hideRequestCallBack === true;
+  // const hideRequestCallBack = Component.hideRequestCallBack === true;
 
   const shouldDisplay = !noRenderPaths.includes(router.pathname) && !hideChrome;
   const [loading, setLoading] = useState(false);
   // Floating widgets and the footer are client-only and non-critical: mount them after load.
   const afterLoad = useAfterLoad();
-  // const [isMobile, setIsMobile] = useState(false);
-  // const [isReady, setIsReady] = useState(false);
-  // useEffect(() => {
-  //   const userAgent = typeof window !== 'undefined' ? navigator.userAgent : '';
-  //   setIsMobile(/Mobi|Android/i.test(userAgent));
-  //   // setIsReady(true);
-  // }, []);
-
-  // Previously: const hideSalesIQPaths = ['/yoga/guide'];
-  // Previously: showSalesIQ = !(router.pathname === '/contact/enquiry' && isMobile) && !hideSalesIQPaths.includes(router.pathname);
-  // The bot CTA is now forced on every page, same as the other floating CTAs below.
   const showSalesIQ = true;
-
-  // Previously: showFloatPhoneRound = !iuiTreatmentPage && !isYogaGuidePage && !hideChrome;
   const showFloatPhoneRound = true;
-  // Previously: showFloatWhatsappPill = showFloatPhoneRound && router.pathname !== '/ivf/landing'
-  // (that avoided duplicating /ivf/landing's own WhatsApp button — its own button is now commented out instead, see ivf/landing.tsx).
+
   const showFloatWhatsappPill = true;
-  /* Lets globals.css align the SalesIQ bubble under FloatPhoneRound (both are always shown now). */
   useEffect(() => {
     document.documentElement.classList.add('gg-phone-round-floats');
     return () => document.documentElement.classList.remove('gg-phone-round-floats');
   }, []);
-
-  // useEffect(() => {
-  //   TagManager.initialize({ gtmId: 'GTM-5T77DVZ' });
-  // }, [router.asPath]);
-
   useEffect(() => {
     const start = () => setLoading(true);
     const end = () => setLoading(false);
@@ -143,7 +117,7 @@ function MyApp({ Component, pageProps }) {
       </ThemeProvider>
       <SpeedInsights />
       {/* Previously: !isParipoornaPage && !iuiTreatmentPage && !isYogaGuidePage && !hideChrome */}
-      {afterLoad && !hideRequestCallBack && <FloatRequestCallBack />}
+      {/* {afterLoad && !hideRequestCallBack && <FloatRequestCallBack />} */}
       {/* {isReady && !iuiTreatmentPage && !ivfHomePage && <FloatWhatsApp />} */}
     </RootLayout>
   );
