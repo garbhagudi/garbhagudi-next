@@ -127,7 +127,9 @@ export async function getStaticPaths() {
   };
   const { data } = await throttledFetch(apolloQuery);
   return {
-    paths: data.blogs.map(({ slug }) => ({ params: { slug } })),
+    paths: data.blogs
+      .filter(({ slug }) => !zeroTrafficBlogRedirects.includes(`/blogs/${slug.toLowerCase()}`))
+      .map(({ slug }) => ({ params: { slug } })),
     fallback: true,
   };
 }
