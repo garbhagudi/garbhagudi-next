@@ -9,7 +9,7 @@ export default function FertilityTest() {
   const [isOpen, setIsOpen] = useState(false);
   const [bookNow, setBookNow] = useState(false);
 
-  const openModal = () => setIsOpen(true);
+  // const openModal = () => setIsOpen(true);
   const closeModal = () => setIsOpen(false);
 
   const packages = [
