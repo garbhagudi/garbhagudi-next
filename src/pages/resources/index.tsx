@@ -70,7 +70,11 @@ const IndexPage = () => {
           </p>
           <div className='mx-auto grid max-w-2xl grid-cols-2 gap-4'>
             {data.map((items) => (
-              <Link key={items.id} href={items.link}>
+              <Link
+                key={items.id}
+                href={items.link}
+                {...(items.newTab && { target: '_blank', rel: 'noreferrer' })}
+              >
                 <div className='flex flex-col items-center justify-center rounded-xl py-3'>
                   <Image
                     quality={85}
@@ -128,7 +132,8 @@ const data = [
     title: 'Video Resources',
     icon: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8kwhyo3z9z07plu7dwlnef',
     desc: 'Informational videos from our social platforms',
-    link: '/resources/video-resources',
+    link: 'https://www.youtube.com/@GarbhaGudiIVFCentre/videos',
+    newTab: true,
   },
   {
     id: '6',
