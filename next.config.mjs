@@ -132,9 +132,21 @@ const nextConfig = {
         destination: '/',
         permanent: false,
       },
+      // Retired landing/contact pages -> home
+      ...[
+        '/lp/ivf-centre-bangalore',
+        '/lp/ivf-treatment',
+        '/lp/ivf-enquiry-form',
+        '/ivf/landing',
+        '/contact/partnership',
+      ].map((source) => ({
+        source,
+        destination: '/',
+        permanent: true,
+      })),
       {
         source: '/ivf-center-bangalore',
-        destination: '/lp/ivf-centre-bangalore',
+        destination: '/',
         permanent: true,
       },
       {
@@ -973,7 +985,7 @@ const nextConfig = {
       },
       {
         source: '/partnership',
-        destination: '/contact/partnership',
+        destination: '/',
         permanent: true,
       },
       {
@@ -1164,7 +1176,7 @@ const nextConfig = {
       },
       {
         source: '/partnership/',
-        destination: '/contact/partnership',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3130,17 +3142,17 @@ const nextConfig = {
       },
       {
         source: '/lp/newsfirstdigital/enquiry',
-        destination: '/lp/ivf-enquiry-form',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/lp/dh/enquiry',
-        destination: '/lp/ivf-enquiry-form',
+        destination: '/',
         permanent: true,
       },
       {
         source: '/features/partnership',
-        destination: '/contact/partnership',
+        destination: '/',
         permanent: true,
       },
       {
