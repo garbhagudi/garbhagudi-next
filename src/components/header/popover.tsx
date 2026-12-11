@@ -173,7 +173,13 @@ export function KnowledgeCenter() {
               <div className='overflow-hidden rounded-lg shadow-lg ring-1 ring-black ring-opacity-5 dark:ring-gray-600 dark:ring-opacity-100'>
                 <div className='relative grid grid-cols-2 gap-8 bg-white bg-opacity-95 p-5 backdrop-blur-2xl dark:bg-gray-800 dark:bg-opacity-95'>
                   {Resources.map((item) => (
-                    <Link key={item.name} href={item.href} passHref className='group'>
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      passHref
+                      className='group'
+                      {...(item.newTab && { target: '_blank', rel: 'noreferrer' })}
+                    >
                       <div
                         className='-m-3 flex items-center rounded-lg p-2 transition duration-150 ease-in-out hover:bg-gg-200 focus:outline-none focus-visible:ring focus-visible:ring-orange-500 focus-visible:ring-opacity-50 dark:hover:bg-gray-600'
                         onClick={() => close()}

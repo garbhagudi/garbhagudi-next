@@ -139,6 +139,7 @@ const nextConfig = {
         '/lp/ivf-enquiry-form',
         '/ivf/landing',
         '/contact/partnership',
+        '/resources/video-resources',
       ].map((source) => ({
         source,
         destination: '/',

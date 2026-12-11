@@ -176,7 +176,8 @@ export const Resources = [
   {
     name: 'Video Resources',
     description: 'Informational video from our social platforms',
-    href: '/resources/video-resources',
+    href: 'https://www.youtube.com/@GarbhaGudiIVFCentre/videos',
+    newTab: true,
     icon: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8kwhyo3z9z07plu7dwlnef',
   },
   {
