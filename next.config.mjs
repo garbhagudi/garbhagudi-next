@@ -140,6 +140,7 @@ const nextConfig = {
         '/ivf/landing',
         '/contact/partnership',
         '/resources/video-resources',
+        '/success-stories',
       ].map((source) => ({
         source,
         destination: '/',
@@ -2963,7 +2964,7 @@ const nextConfig = {
       },
       {
         source: '/testimonials',
-        destination: '/success-stories',
+        destination: '/',
         permanent: true,
       },
       {
@@ -3048,7 +3049,7 @@ const nextConfig = {
       },
       {
         source: '/shortcodes/testimonials/',
-        destination: '/success-stories',
+        destination: '/',
         permanent: true,
       },
       {
