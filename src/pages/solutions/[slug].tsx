@@ -16,7 +16,7 @@ export const getStaticProps = async ({ params }) => {
   const { data } = await apolloClient.query({
     query: gql`
       query ($slug: String!) {
-        article(where: { slug: $slug }) {
+        stagingArticle(where: { slug: $slug }) {
           id
           title
           slug
@@ -47,14 +47,14 @@ export const getStaticProps = async ({ params }) => {
       slug: params.slug,
     },
   });
-  if (data?.error || !data.article) {
+  if (data?.error || !data.stagingArticle) {
     return {
       notFound: true,
     };
   }
   return {
     props: {
-      article: data.article,
+      article: data.stagingArticle,
     },
     revalidate: 180,
   };
@@ -64,7 +64,7 @@ export const getStaticPaths = async () => {
   const { data } = await apolloClient.query({
     query: gql`
       query {
-        articles {
+        stagingArticles {
           title
           slug
         }
@@ -72,7 +72,7 @@ export const getStaticPaths = async () => {
     `,
   });
   return {
-    paths: data.articles.map(({ slug }) => ({ params: { slug } })),
+    paths: data.stagingArticles.map(({ slug }) => ({ params: { slug } })),
     fallback: true,
   };
 };
