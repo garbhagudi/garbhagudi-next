@@ -98,7 +98,7 @@ const IndexPage = ({ articles }: Article) => {
                       item?.logoUrl ||
                       'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8vedmm58v307plpau6ntfd'
                     }
-                    alt="Infertility treatment at GarbhaGudi IVF Centre, Bangalore"
+                    alt='Infertility treatment at GarbhaGudi IVF Centre, Bangalore'
                     width={100}
                     height={100}
                     loading='lazy'
