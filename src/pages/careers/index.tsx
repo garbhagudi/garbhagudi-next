@@ -55,20 +55,23 @@ const IndexPage = ({ careers }) => {
         {/* Primary Tags */}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <title>Careers | GarbhaGudi</title>
-        <meta name='title' content='Careers | GarbhaGudi IVF Centre' />
+        <meta name='title' content='Careers in Fertility Care, Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
+          content='Want a career in fertility care? See open roles at GarbhaGudi IVF Centre in Bangalore, Hosur, Davanagere and Tumkur, from nursing to marketing. Apply online.'
         />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Career | GarbhaGudi IVF Centre' />
+        <meta
+          property='og:title'
+          content='Careers in Fertility Care, Bangalore | GarbhaGudi IVF Centre'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
+          content='Want a career in fertility care? See open roles at GarbhaGudi IVF Centre in Bangalore, Hosur, Davanagere and Tumkur, from nursing to marketing. Apply online.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -80,10 +83,13 @@ const IndexPage = ({ careers }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Career | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='Careers in Fertility Care, Bangalore | GarbhaGudi IVF Centre'
+        />
         <meta
           name='twitter:description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
+          content='Want a career in fertility care? See open roles at GarbhaGudi IVF Centre in Bangalore, Hosur, Davanagere and Tumkur, from nursing to marketing. Apply online.'
         />
         <meta
           name='twitter:image'
@@ -109,7 +115,7 @@ const IndexPage = ({ careers }) => {
       <div className='mx-auto max-w-7xl'>
         <div>
           <h1 className='py-6 text-center font-heading text-2xl font-bold text-gray-800 dark:text-gray-200 sm:text-4xl'>
-            GarbhaGudi – Certified Healthy Workplace
+            Careers at GarbhaGudi IVF Centre, Bangalore
           </h1>
           <Link href='/about/awards-and-accolades/garbhagudi-certified-healthy-workplace'>
             <div>
@@ -134,9 +140,9 @@ const IndexPage = ({ careers }) => {
             patient at a time.{' '}
           </p>
           <div className='mx-auto mt-2 max-w-7xl font-content text-lg'>
-            We go against the status quo and make actual transformation in patients’ lives. All our
-            employees are empowered to do the best work of their lives by making daily impact and
-            growing quickly.
+            We question old habits and keep looking for clearer, kinder ways to care for every
+            patient who walks in. Here you take on real responsibility early, see what your work
+            changes each day and grow quickly.
           </div>
           <div className='mx-auto mt-2 max-w-7xl font-content text-lg'>
             If you feel that you need an organization where you can do your best work, apply now!
@@ -197,7 +203,7 @@ export const getStaticProps = async () => {
   const { data } = await apolloClient.query({
     query: gql`
       query {
-        careers(orderBy: publishedAt_DESC) {
+        stagingCareers(orderBy: publishedAt_DESC) {
           position
           slug
           location
@@ -214,7 +220,7 @@ export const getStaticProps = async () => {
 
   return {
     props: {
-      careers: data.careers,
+      careers: data.stagingCareers,
     },
     revalidate: 180,
   };
