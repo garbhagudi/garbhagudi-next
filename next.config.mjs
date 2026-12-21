@@ -141,6 +141,7 @@ const nextConfig = {
         '/contact/partnership',
         '/resources/video-resources',
         '/success-stories',
+        '/doctors-speak',
       ].map((source) => ({
         source,
         destination: '/',
