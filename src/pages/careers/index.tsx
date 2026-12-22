@@ -148,9 +148,14 @@ const IndexPage = ({ careers }) => {
         <div className='container mx-auto mb-2 flex w-full items-center justify-center'>
           <div className='mt-6 grid grid-cols-1 gap-6 px-3 pb-6 md:grid-cols-2 lg:grid-cols-3'>
             {careers?.map((items: CareerProps) => (
-              <Link href={`careers/${items?.slug}`} passHref key={items?.id} className='group'>
-                <div className='mx-auto rounded-lg border bg-gradient-to-br from-pink-50 to-purple-50 shadow-md duration-300 hover:-translate-x-2 hover:-translate-y-2 hover:bg-gradient-to-br hover:from-pink-100 hover:via-brandPurple2 hover:to-brandPurple hover:shadow-2xl hover:transition-all dark:border-gray-600 dark:from-gray-800 dark:to-slate-800 dark:hover:from-gray-700 dark:hover:to-transparent'>
-                  <div className='flex flex-col justify-between p-4 leading-normal'>
+              <Link
+                href={`careers/${items?.slug}`}
+                passHref
+                key={items?.id}
+                className='group h-full'
+              >
+                <div className='flex h-full flex-col rounded-lg border bg-gradient-to-br from-pink-50 to-purple-50 shadow-md duration-300 hover:-translate-x-2 hover:-translate-y-2 hover:bg-gradient-to-br hover:from-pink-100 hover:via-brandPurple2 hover:to-brandPurple hover:shadow-2xl hover:transition-all dark:border-gray-600 dark:from-gray-800 dark:to-slate-800 dark:hover:from-gray-700 dark:hover:to-transparent'>
+                  <div className='flex flex-1 flex-col justify-between p-4 leading-normal'>
                     <div className='flex items-center space-x-2'>
                       <Image
                         quality={85}
@@ -165,7 +170,7 @@ const IndexPage = ({ careers }) => {
                         {items?.position}
                       </h5>
                     </div>
-                    <div className='h-24 text-gray-800 dark:text-gray-200'>
+                    <div className='flex-1 text-gray-800 dark:text-gray-200'>
                       <p className='mb-1 font-content text-sm font-semibold'>
                         Location: {items?.location}
                       </p>
