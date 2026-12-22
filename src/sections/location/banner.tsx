@@ -10,7 +10,7 @@ const Banner = ({ branchTitle }) => {
         <Image
           quality={85}
           src='https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8vb8pz586107pldfljrjaq'
-          alt=''
+          alt='GarbhaGudi IVF Centre, locations'
           aria-hidden='true'
           fill
           priority
@@ -26,13 +26,11 @@ const Banner = ({ branchTitle }) => {
                 </span>
                 <h1 className='font-heading text-3xl font-bold leading-tight lg:text-4xl'>
                   {' '}
-                  IVF Centre
+                  GarbhaGudi IVF Centres in Bangalore, Davanagere and Hosur
                   {branchTitle && <span className='text-brandPink'> in {branchTitle}</span>}
                 </h1>
                 <h3 className='mt-4 font-content font-semibold leading-7 text-gray-800 dark:text-gray-200'>
-                  GarbhaGudi is a new-generation chain of infertility centres, offering advanced
-                  fertility treatment and expertise to address the increasing problem of
-                  infertility.
+                  Fertility specialists, embryologists and andrologists in one team, at 10 GarbhaGudi IVF Centres across Karnataka and Tamil Nadu.
                 </h3>
               </div>
               <div className='text-center lg:px-3 lg:text-left'>

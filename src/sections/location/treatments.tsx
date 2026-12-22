@@ -20,7 +20,7 @@ const TreatmentOptions = ({ branch, image }: TreatmentOptionsProps) => {
             className='w-20 rounded-lg bg-white dark:bg-gray-200/70'
             loading='lazy'
           />
-          <div className='font-lexend text-xl font-bold'>NABH Certified*</div>
+          <div className='font-lexend text-xl font-bold'>Accredited by NABH</div>
         </div>
       )}
       <div className='px-2 py-16 text-center font-heading text-xl font-bold lg:py-20 lg:text-2xl'>
@@ -70,56 +70,56 @@ const Data = [
   {
     id: 1,
     treatent: 'IVF Treatment',
-    desc: "Unlock the doors of parenthood with GarbhaGudi's advanced IVF treatment options and give your dreams of starting a family a new lease of life.",
+    desc: 'One team plans and explains every stage of your IVF, from your first scan to embryo transfer. Everybody responds differently; your fertility doctor will explain the risks and whether IVF is right for you.',
     link: '/treatments/ivf-treatment-in-bangalore',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75xwg6h0v007pngs2mcusa',
   },
   {
     id: 2,
     treatent: 'ICSI',
-    desc: "Take the first step towards parenthood with GarbhaGudi's state-of-the-art ICSI treatment, which offers a high success rate for couples struggling with infertility.",
+    desc: "Your specialist will tell you if your reports call for ICSI, and explain why and what each step involves before you begin.",
     link: '/treatments/icsi-treatment-in-bangalore',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75xwgsh0v407pnuirvx6v1',
   },
   {
     id: 3,
     treatent: 'IUI',
-    desc: "Experience the joy of parenthood with GarbhaGudi's IUI treatment, designed to increase your chances of pregnancy in a natural way.",
+    desc: "A less invasive option that many couples consider first. Your specialist will tell you whether IUI suits your reports.",
     link: '/treatments/iui-treatment-in-bangalore',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75xwhhh0v807pn6j9p68jj',
   },
   {
     id: 4,
     treatent: 'TESA/PESA',
-    desc: "Get the chance to father a child with GarbhaGudi's TESA/PESA treatment, a revolutionary option for men with low sperm count or poor sperm quality.",
+    desc: "Sperm retrieval for men with low sperm count or poor sperm quality, when your andrologist advises it. You'll know what the procedure involves before you decide.",
     link: '/treatments/pesa-and-tesa',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75y8nfh0x107pnt4cytv4g',
   },
   {
     id: 5,
     treatent: 'Blastocyst Culture',
-    desc: 'Maximize your chances with blastocyst culture treatment, which allows embryos to grow for a longer period before transfer, increasing the chances of implantation.',
+    desc: 'Embryos grow in the lab for a longer period before transfer. Your doctor and embryologist will explain whether blastocyst culture suits your treatment.',
     link: '/treatments/ivf-treatment-in-bangalore',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75y8nsh0x507pn2ena7rc5',
   },
   {
     id: 6,
     treatent: 'Gyanec Treatments',
-    desc: "Say goodbye to gynecological problems with GarbhaGudi's comprehensive range of treatments, specially designed to keep you healthy and fertile.",
+    desc: "Treatment for gynaecological conditions that can affect your health and fertility. Your doctor explains each option and what it involves.",
     link: '/resources/causes/polycystic-ovarian-syndrome-pcos',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75y8ofh0x907pnpm4xtraw',
   },
   {
     id: 7,
     treatent: 'Natural Conception',
-    desc: "Start your journey to parenthood with GarbhaGudi's natural conception program, which helps you understand their fertility and increase their chances of conceiving.",
+    desc: "Want to try naturally before treatment? Our natural conception programme helps you understand your fertility and what your reports mean, with your doctor guiding each step.",
     link: '/treatments/natural-pregnancy',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75y8p0h0xd07pnzx4wnhdr',
   },
   {
     id: 8,
     treatent: 'Semen Analysis / CASA',
-    desc: "Get a detailed analysis of your semen and understand your fertility status with GarbhaGudi's advanced Semen Analysis/CASA service.",
+    desc: "A detailed semen analysis, including computer-assisted semen analysis (CASA), helps you understand your fertility status. Your andrologist talks you through the results.",
     link: '/resources/diagnosis/semen-analysis',
     image: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms75y8plh0xh07pn6z5ixmoe',
   },
