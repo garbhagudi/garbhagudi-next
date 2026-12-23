@@ -145,7 +145,7 @@ export const getStaticProps = async ({ params }) => {
   const { data } = await apolloClient.query({
     query: gql`
       query ($slug: String!) {
-        branch(where: { slug: $slug }) {
+        stagingBranch(where: { slug: $slug }) {
           branchPicture {
             url
           }
@@ -212,9 +212,18 @@ export const getStaticProps = async ({ params }) => {
     },
   });
 
+  if (!data?.stagingBranch) {
+    return {
+      redirect: {
+        destination: '/locations',
+        permanent: false,
+      },
+    };
+  }
+
   return {
     props: {
-      branch: data.branch,
+      branch: data.stagingBranch,
       accordionSections: data?.accordionSections || [],
     },
     revalidate: 180,
@@ -225,7 +234,7 @@ export async function getStaticPaths() {
   const { data } = await apolloClient.query({
     query: gql`
       {
-        branches {
+        stagingBranches {
           slug
           title
         }
@@ -234,7 +243,7 @@ export async function getStaticPaths() {
   });
 
   return {
-    paths: data.branches.map(({ slug }) => ({ params: { slug } })),
+    paths: data.stagingBranches.map(({ slug }) => ({ params: { slug } })),
     fallback: true,
   };
 }
