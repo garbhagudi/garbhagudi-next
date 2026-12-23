@@ -24,11 +24,12 @@ const Header = () => {
                   <span className='block xl:inline'>About GarbhaGudi</span>
                 </h1>
                 <p className='text-brandDark z-10 mt-3 overflow-visible font-content text-base text-gray-800 dark:text-gray-200 sm:mx-auto sm:mt-5 sm:max-w-xl sm:text-lg md:mt-5 md:text-xl lg:mx-0'>
-                  GarbhaGudi is a chain of new generation infertility treatment hospitals equipped
-                  with state-of-the-art infrastructure and cutting-edge technology to address this
-                  ever-increasing problem of infertility. It was founded by a team of committed
-                  entrepreneurs and healthcare specialists, led by Dr. Asha S Vijay, who is a
-                  renowned gynecologist and fertility specialist.
+                  GarbhaGudi IVF Centre was founded in 2011 by a team of entrepreneurs and
+                  healthcare specialists led by Dr Asha S Vijay (MBBS, DNB (OBG), DGO, PGD-RM&E),
+                  gynaecologist and fertility specialist. Today our fertility specialists,
+                  embryologists, andrologists, yoga therapists and a psychiatric consultant work
+                  together across 10 centres in Karnataka and Tamil Nadu, so every part of your care
+                  is planned as one.
                 </p>
               </div>
             </main>
