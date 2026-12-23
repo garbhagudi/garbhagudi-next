@@ -18,8 +18,13 @@ const Locations = ({ branches }) => {
       <Head>
         {/* Primary Tags */}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre</title>
-        <meta name='title' content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre' />
+        <title>
+          IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre
+        </title>
+        <meta
+          name='title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre'
+        />
         <meta
           name='description'
           content='Find a GarbhaGudi IVF Centre near you: 10 centres across Bangalore, Davanagere and Hosur. See each address and Book a consultation or call for an appointment +91 9108910832.'
@@ -34,7 +39,10 @@ const Locations = ({ branches }) => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centrea' />
+        <meta
+          property='og:title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centrea'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
@@ -51,7 +59,10 @@ const Locations = ({ branches }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre'
+        />
         <meta
           name='twitter:description'
           content='GarbhaGudi is a place where dreams come alive, hopes never fade, and possibilities never end. We ceaselessly work to help you cherish the golden moment of holding your little bundles of joy.'

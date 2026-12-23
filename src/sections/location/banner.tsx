@@ -30,7 +30,8 @@ const Banner = ({ branchTitle }) => {
                   {branchTitle && <span className='text-brandPink'> in {branchTitle}</span>}
                 </h1>
                 <h3 className='mt-4 font-content font-semibold leading-7 text-gray-800 dark:text-gray-200'>
-                  Fertility specialists, embryologists and andrologists in one team, at 10 GarbhaGudi IVF Centres across Karnataka and Tamil Nadu.
+                  Fertility specialists, embryologists and andrologists in one team, at 10
+                  GarbhaGudi IVF Centres across Karnataka and Tamil Nadu.
                 </h3>
               </div>
               <div className='text-center lg:px-3 lg:text-left'>
