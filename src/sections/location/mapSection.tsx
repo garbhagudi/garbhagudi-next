@@ -12,6 +12,7 @@ interface MapSectionProps {
   maplink: string;
   address: string;
   phone?: string;
+  branchManagerPhone?: string;
   description: RichTextContent;
   doctors: {
     id: string;
@@ -41,6 +42,7 @@ const MapSection = ({
   maplink,
   address,
   phone,
+  branchManagerPhone,
   description,
   doctors,
   title,
@@ -49,6 +51,7 @@ const MapSection = ({
 }: MapSectionProps) => {
   const [showFullText, setShowFullText] = useState(false);
   const phoneNumber = phone?.trim();
+  const branchManagerNumber = branchManagerPhone?.trim().replace(/\s+/g, ' ');
 
   return (
     <div className='px-3'>
@@ -94,6 +97,16 @@ const MapSection = ({
                     </div>
                     <p className='font-qs text-sm leading-relaxed text-gray-800 dark:text-gray-200'>
                       <Link href={toTelHref(phoneNumber)}>{phoneNumber}</Link>
+                    </p>
+                  </>
+                )}
+                {branchManagerNumber && (
+                  <>
+                    <div className='mt-4 font-qs text-xs font-semibold tracking-widest text-gray-800 dark:text-gray-200'>
+                      BRANCH MANAGER
+                    </div>
+                    <p className='font-qs text-sm leading-relaxed text-gray-800 dark:text-gray-200'>
+                      {branchManagerNumber}
                     </p>
                   </>
                 )}

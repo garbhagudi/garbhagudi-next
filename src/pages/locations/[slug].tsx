@@ -15,9 +15,6 @@ const VirtualTour = dynamic(() => import('sections/location/virtualTour'), { ssr
 const AccordionSection = dynamic(() => import('sections/accordianSection/accordionSection'), {
   ssr: false,
 });
-// const ExtraSlot = dynamic(() => import('sections/fertility-experts/ExtraSlot'), {
-//   ssr: false,
-// });
 
 const Branch = ({ branch, accordionSections }) => {
   const router = useRouter();
@@ -120,6 +117,7 @@ const Branch = ({ branch, accordionSections }) => {
         maplink={branch?.mapLink}
         address={branch?.address}
         phone={branch?.phone}
+        branchManagerPhone={branch?.branchManagerPhoneNumber}
         description={branch?.about?.raw?.children}
         doctors={branch?.doctors}
         title={branch?.title}
@@ -152,6 +150,7 @@ export const getStaticProps = async ({ params }) => {
           title
           address
           phone
+          branchManagerPhoneNumber
           about {
             raw
           }
