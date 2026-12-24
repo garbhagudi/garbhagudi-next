@@ -106,7 +106,7 @@ const MapSection = ({
                       BRANCH MANAGER
                     </div>
                     <p className='font-qs text-sm leading-relaxed text-gray-800 dark:text-gray-200'>
-                      <Link href={toTelHref(branchManagerNumber)}>{branchManagerNumber}</Link>
+                      {branchManagerNumber}
                     </p>
                   </>
                 )}
