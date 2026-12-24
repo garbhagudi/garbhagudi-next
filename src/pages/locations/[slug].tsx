@@ -120,6 +120,7 @@ const Branch = ({ branch, accordionSections }) => {
         maplink={branch?.mapLink}
         address={branch?.address}
         phone={branch?.phone}
+        branchManagerPhone={branch?.branchManagerPhoneNumber}
         description={branch?.about?.raw?.children}
         doctors={branch?.doctors}
         title={branch?.title}
@@ -152,6 +153,7 @@ export const getStaticProps = async ({ params }) => {
           title
           address
           phone
+          branchManagerPhoneNumber
           about {
             raw
           }
