@@ -96,15 +96,12 @@ const BlogFooter = () => {
                 About Us
               </h2>
               <p className='font-qs text-lg text-gray-100'>
-                GarbhaGudi is a chain of New-Generation Infertility Treatment Hospitals equipped
-                with state-of- art-infrastructure &amp; cutting-edge IVF Technology to address
-                infertility issues &amp; their emotional &amp; mental effects on couples. We have a
-                team of qualified &amp; experienced doctors; their in-depth knowledge &amp;
-                expertise leaves no stone unturned to solve all your infertility issues. The
-                Supportive &amp; caring staff is always by your side to motivate &amp; guide you
-                throughout the journey. GarbhaGudi IVF, the best fertility treatment hospital in
-                Bangalore, provides emotional support to couples facing infertility issues and
-                sexual problems
+                Since 2011, GarbhaGudi IVF Centre has cared for couples facing infertility and the
+                strain it brings, across 10 centres in Karnataka and Tamil Nadu. Our fertility
+                specialists, embryologists, andrologists, yoga therapists and a psychiatric
+                consultant work as one team, so our medical care and our peace of mind are planned
+                together. Our staff stay beside you at every visit, and you can talk to us about
+                sexual health concerns too. No question is too small.
               </p>
               <Link
                 className='text-brandDark hover:bg-brandDark block w-full rounded-md bg-white px-5 py-3 text-center font-content text-base font-semibold hover:text-black sm:inline-block sm:w-auto'
