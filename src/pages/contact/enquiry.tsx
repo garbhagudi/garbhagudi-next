@@ -21,11 +21,11 @@ const IndexPage = () => {
           as='image'
         />
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Enquiry Form | GarbhaGudi</title>
+        <title>Enquiry Form | GarbhaGudi IVF Centre</title>
         <meta name='title' content='Enquiry Form | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='Send an enquiry to GarbhaGudi IVF Centre. Leave your name and number and our team will call you back about appointments or treatment. Or call +91 9108 9108 32.'
         />
 
         {/* Open Graph / Facebook */}
@@ -34,7 +34,7 @@ const IndexPage = () => {
         <meta property='og:url' content='https://garbhagudi.com/enquiry' />
         <meta
           property='og:description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='Send an enquiry to GarbhaGudi IVF Centre. Leave your name and number and our team will call you back about appointments or treatment. Or call +91 9108 9108 32.'
         />
         <meta property='og:type' content='website' />
         <meta
