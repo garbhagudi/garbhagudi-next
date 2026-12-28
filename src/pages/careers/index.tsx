@@ -203,7 +203,7 @@ export const getStaticProps = async () => {
   const { data } = await apolloClient.query({
     query: gql`
       query {
-        stagingCareers(orderBy: publishedAt_DESC) {
+        careers(orderBy: publishedAt_DESC) {
           position
           slug
           location
@@ -220,7 +220,7 @@ export const getStaticProps = async () => {
 
   return {
     props: {
-      careers: data.stagingCareers,
+      careers: data.careers,
     },
     revalidate: 180,
   };

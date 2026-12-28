@@ -15,7 +15,7 @@ export const getStaticProps = async ({ params }) => {
   const { data } = await apolloClient.query({
     query: gql`
       query ($slug: String!) {
-        stagingCareer(where: { slug: $slug }) {
+        career(where: { slug: $slug }) {
           title
           slug
           metaTitle
@@ -40,7 +40,7 @@ export const getStaticProps = async ({ params }) => {
       slug: params.slug,
     },
   });
-  if (!data || !data?.stagingCareer) {
+  if (!data || !data?.career) {
     return {
       redirect: {
         destination: '/careers',
@@ -50,7 +50,7 @@ export const getStaticProps = async ({ params }) => {
   }
   return {
     props: {
-      career: data.stagingCareer,
+      career: data.career,
     },
     revalidate: 180,
   };
@@ -60,7 +60,7 @@ export const getStaticPaths = async () => {
   const { data } = await apolloClient.query({
     query: gql`
       {
-        stagingCareers {
+        careers {
           slug
         }
       }
@@ -68,7 +68,7 @@ export const getStaticPaths = async () => {
   });
 
   return {
-    paths: data.stagingCareers.map(({ slug }) => ({ params: { slug } })),
+    paths: data.careers.map(({ slug }) => ({ params: { slug } })),
     fallback: true,
   };
 };
