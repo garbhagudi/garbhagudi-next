@@ -38,7 +38,7 @@ const EventDetails = () => {
           ))}
         </div>
         <div className='py-8 xl:max-w-3xl'>
-          <div className='my-8 font-lexend text-3xl font-bold lg:text-4xl'> Swasthya Sapthaha</div>
+          <div className='my-8 font-lexend text-3xl font-bold lg:text-4xl'>Swasthya Sapthaha: A 7-Day Yoga and Wellness Programme</div>
           <div>
             Swasthya Sapthha is not just a physical practice — it’s a pathway to balance, awareness,
             and deep inner healing. This week, take a step towards a healthier you, supported by a
@@ -55,7 +55,7 @@ const EventDetails = () => {
               ))}
             </ol>
           </div>
-          <div className='mt-5 text-xl font-bold'>Exciting Rewards Await !!:</div>
+          <div className='mt-5 text-xl font-bold'>Recognising Your Commitment</div>
           <div>
             We recognize and celebrate your commitment to wellness. At the end of the event, we will
             honour:
@@ -74,7 +74,7 @@ const EventDetails = () => {
             </ol>
           </div>
           <div className='mt-1'>
-            Show up, engage wholeheartedly, and you could win amazing prizes!
+            Participants who complete every session and take an active part are recognised at the closing ceremony.
           </div>
           <div className='mt-5 text-xl font-bold'>General Guidelines for Participants :</div>
           <div className='mt-2'>
@@ -212,7 +212,7 @@ const whatToExpect = [
     title: 'Diet and Acupressure',
     image: Banner_2,
     description:
-      'Preferably, Satvic foods are good for health and also have the power to prevent and heal diseases. We will help you make a healthy food addition to your life. This workshop is designed in a way that you absorb the knowledge without getting overwhelmed & can actually implement it in your life. Our nutritionist will give tips for having a healthy diet and acupressure for common ailments.',
+      'Satvik foods can be part of a healthy diet. This workshop helps you add simple, healthy foods to your daily meals, in a way that is easy to follow.',
   },
   {
     id: 4,
@@ -301,7 +301,7 @@ const points = [
   {
     id: 4,
     point:
-      'Educate about how the practice of Yoga, Diet, and Acupressure can help in curing common ailments and maintaining health.',
+      'Show how yoga, diet and acupressure can support everyday health and help you manage common ailments.',
   },
   {
     id: 5,

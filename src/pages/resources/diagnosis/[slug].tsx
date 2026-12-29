@@ -30,6 +30,8 @@ export const getStaticProps = async ({ params }) => {
             raw
             text
           }
+          metaTitle
+          metaDescription
         }
       }
     `,
@@ -74,7 +76,7 @@ const Diagnosis = ({ diagnosis }) => {
   }
 
   const pageUrl = `https://www.garbhagudi.com/resources/diagnosis/${diagnosis?.slug}`;
-  const description = diagnosis?.content?.text?.slice(0, 160) || '';
+  const description = diagnosis?.metaDescription || diagnosis?.content?.text?.slice(0, 160) || '';
   const imageUrl = diagnosis?.image?.url;
 
   // JSON.stringify escapes quotes; "<" is escaped so content can't close the script tag
@@ -112,7 +114,8 @@ const Diagnosis = ({ diagnosis }) => {
     aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.8', ratingCount: '604' },
   });
 
-  const title = `${diagnosis?.title} | GarbhaGudi`;
+  const title = diagnosis?.metaTitle || `${diagnosis?.title} | GarbhaGudi`;
+  const ogTitle = diagnosis?.metaTitle || `${diagnosis?.title} | GarbhaGudi IVF Centre`;
   return (
     <div>
       <Head>
@@ -120,12 +123,12 @@ const Diagnosis = ({ diagnosis }) => {
         <link rel='canonical' href={pageUrl} />
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <title>{title}</title>
-        <meta name='title' content={`${diagnosis?.title} | GarbhaGudi IVF Centre`} />
+        <meta name='title' content={ogTitle} />
         <meta name='description' content={description} />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content={`${diagnosis?.title} | GarbhaGudi IVF Centre`} />
+        <meta property='og:title' content={ogTitle} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content={pageUrl} />
         <meta property='og:description' content={description} />
@@ -136,7 +139,7 @@ const Diagnosis = ({ diagnosis }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={`${diagnosis?.title} | GarbhaGudi IVF Centre`} />
+        <meta name='twitter:title' content={ogTitle} />
         <meta name='twitter:description' content={description} />
         <meta name='twitter:image' content={diagnosis?.image?.url} />
 

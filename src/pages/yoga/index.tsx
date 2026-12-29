@@ -27,24 +27,23 @@ const Yoga: NextPage = () => {
     <>
       <Head>
         <title>
-          Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF
-          Centre
+          Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre
         </title>
         <meta
           name='description'
-          content='Join us for week of Transformative Week of Wellness, Awareness & Inner Balance | Register | Join the WhatsApp Group to get updates'
+          content='Swasthya Sapthaha by GarbhaGudi IVF Centre: 7 days of yoga, diet and acupressure sessions in English and Kannada. Register and join the WhatsApp group.'
         />
         <meta
           name='title'
-          content='Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF Centre'
+          content='Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre'
         />
         <meta
           name='og:title'
-          content='Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF Centre'
+          content='Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre'
         />
         <meta
           name='og:description'
-          content='Join us for week of Transformative Week of Wellness, Awareness & Inner Balance | Register | Join the WhatsApp Group to get updates'
+          content='Swasthya Sapthaha by GarbhaGudi IVF Centre: 7 days of yoga, diet and acupressure sessions in English and Kannada. Register and join the WhatsApp group.'
         />
         <meta
           property='og:image'
@@ -62,8 +61,8 @@ const Yoga: NextPage = () => {
       <Benefits />
       <Curriculum />
       <RecordedSessions />
-      <AboutDoctors />
-      <Testimonial />
+      {/* <AboutDoctors /> */}
+      {/* <Testimonial /> */}
       <Faq />
       <Register />
       <MobileFooter />
