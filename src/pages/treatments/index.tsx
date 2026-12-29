@@ -86,7 +86,9 @@ const IndexPage = ({ treatments }: TreatmentProps) => {
         text4={''}
       />
       <div className='mx-auto max-w-7xl'>
-        <h1 className='pt-12 text-center font-heading text-4xl font-semibold'>Fertility Treatment Options in Bangalore</h1>
+        <h1 className='pt-12 text-center font-heading text-4xl font-semibold'>
+          Fertility Treatment Options in Bangalore
+        </h1>
         <div className='w-full max-w-7xl px-2 py-16 sm:px-0'>
           <TabGroup>
             <TabList className={'flex space-x-1 rounded-xl bg-brandPink p-1'}>

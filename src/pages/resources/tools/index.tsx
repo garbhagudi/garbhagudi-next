@@ -17,8 +17,11 @@ const IndexPage = () => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Tools and Calculator | GarbhaGudi</title>
-        <meta name='title' content='Tools and Calculator | GarbhaGudi IVF Centre' />
+        <title>Fertility and Ovulation Calculators | GarbhaGudi IVF Centre</title>
+        <meta
+          name='title'
+          content='Fertility and Ovulation Calculators | GarbhaGudi IVF Centre IVF Centre'
+        />
         <meta
           name='description'
           content='Use these tools to know your fertility quotient, check for your next menstrual cycle, fertile window, pregnancy due date and more...'
@@ -26,7 +29,10 @@ const IndexPage = () => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Tools and Calculator | GarbhaGudi IVF Centre' />
+        <meta
+          property='og:title'
+          content='Fertility and Ovulation Calculators | GarbhaGudi IVF Centre IVF Centre'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
@@ -43,7 +49,10 @@ const IndexPage = () => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Tools and Calculator | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='Fertility and Ovulation Calculators | GarbhaGudi IVF Centre IVF Centre'
+        />
         <meta
           name='twitter:description'
           content='Use these tools to know your fertility quotient, check for your next menstrual cycle, fertile window, pregnancy due date and more...'
@@ -69,7 +78,7 @@ const IndexPage = () => {
         text4={''}
       />
       <h1 className='mx-auto max-w-7xl pt-12 text-center font-heading text-4xl font-semibold'>
-        Tools and Calcualtors
+        Fertility Tools and Calculators
       </h1>
       <p className='mx-auto max-w-7xl px-2 pt-6 text-center font-content font-semibold'></p>
       <div className='mx-auto flex max-w-7xl py-6 sm:py-12'>

@@ -13,9 +13,6 @@ import baseRichTextRenderers from 'components/richTextRenderers';
 const Cta = dynamic(() => import('sections/gg-care/cta'), { ssr: false });
 const Share = dynamic(() => import('components/share'), { ssr: false });
 const FAQs = dynamic(() => import('components/FAQs'), { ssr: false });
-const VideoTestimonials = dynamic(() => import('sections/fertility-experts/videoTestimonials'), {
-  ssr: false,
-});
 const AccordionSection = dynamic(() => import('sections/accordianSection/accordionSection'), {
   ssr: false,
 });

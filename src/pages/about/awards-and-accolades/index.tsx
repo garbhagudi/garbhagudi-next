@@ -81,7 +81,7 @@ const Awards = ({ award }: Award) => {
         <meta name='title' content={`Awards & Certifications | GarbhaGudi IVF Centre`} />
         <meta
           name='description'
-          content="See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more."
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
 
         {/* Open Graph / Facebook */}
@@ -91,7 +91,7 @@ const Awards = ({ award }: Award) => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content="See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more."
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -106,7 +106,7 @@ const Awards = ({ award }: Award) => {
         <meta name='twitter:title' content={`Awards & Certifications | GarbhaGudi IVF Centre`} />
         <meta
           name='twitter:description'
-          content="See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more."
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
         <meta
           name='twitter:image'

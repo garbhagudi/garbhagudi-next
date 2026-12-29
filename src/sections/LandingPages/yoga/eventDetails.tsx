@@ -38,7 +38,9 @@ const EventDetails = () => {
           ))}
         </div>
         <div className='py-8 xl:max-w-3xl'>
-          <div className='my-8 font-lexend text-3xl font-bold lg:text-4xl'>Swasthya Sapthaha: A 7-Day Yoga and Wellness Programme</div>
+          <div className='my-8 font-lexend text-3xl font-bold lg:text-4xl'>
+            Swasthya Sapthaha: A 7-Day Yoga and Wellness Programme
+          </div>
           <div>
             Swasthya Sapthha is not just a physical practice — it’s a pathway to balance, awareness,
             and deep inner healing. This week, take a step towards a healthier you, supported by a
@@ -74,7 +76,8 @@ const EventDetails = () => {
             </ol>
           </div>
           <div className='mt-1'>
-            Participants who complete every session and take an active part are recognised at the closing ceremony.
+            Participants who complete every session and take an active part are recognised at the
+            closing ceremony.
           </div>
           <div className='mt-5 text-xl font-bold'>General Guidelines for Participants :</div>
           <div className='mt-2'>
