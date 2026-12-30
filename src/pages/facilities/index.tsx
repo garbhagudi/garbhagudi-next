@@ -37,7 +37,7 @@ const IndexPage = ({ articles }: Article) => {
         <meta name='title' content='Facilities | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content="Explore top-notch facilities designed for comfort & convenience. From modern amenities to exceptional services, we've got you covered! Visit us today!"
+          content="Know the GarbhaGudi IVF Centre's facilities and cost guides for infertility tests, IUI, laparoscopy and more. Visit us."
         />
 
         {/* Breadcrumb Schema */}
@@ -54,7 +54,7 @@ const IndexPage = ({ articles }: Article) => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content="Explore top-notch facilities designed for comfort & convenience. From modern amenities to exceptional services, we've got you covered! Visit us today!"
+          content="Know the GarbhaGudi IVF Centre's facilities and cost guides for infertility tests, IUI, laparoscopy and more. Visit us."
         />
         <meta property='og:type' content='website' />
         <meta
@@ -69,7 +69,7 @@ const IndexPage = ({ articles }: Article) => {
         <meta name='twitter:title' content='Facilities | GarbhaGudi IVF Centre' />
         <meta
           name='twitter:description'
-          content="Explore top-notch facilities designed for comfort & convenience. From modern amenities to exceptional services, we've got you covered! Visit us today!"
+          content="Know the GarbhaGudi IVF Centre's facilities and cost guides for infertility tests, IUI, laparoscopy and more. Visit us."
         />
         <meta
           name='twitter:image'
@@ -87,11 +87,11 @@ const IndexPage = ({ articles }: Article) => {
         text4={''}
       />
       <h1 className='mx-auto max-w-7xl pt-12 text-center font-heading text-4xl font-semibold'>
-        Facilities
+        Facilities and Treatment Costs in Bangalore
       </h1>
       <p className='mx-auto max-w-7xl px-1 pt-6 text-center font-content font-semibold'>
-        GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work
-        to help you cherish the golden moment of holding your bundle of joy
+        Before you begin treatment, it helps to know what each test and procedure involves and what
+        it costs. Start with the guides below, then ask our team anything; no question is too small.
       </p>
       <div className='mx-auto flex max-w-7xl py-6 sm:py-12'>
         <div className='mx-auto grid grid-cols-1 gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3'>
