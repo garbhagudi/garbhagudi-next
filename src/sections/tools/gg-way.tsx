@@ -73,11 +73,10 @@ const ggway = [
     title: "Couple's Delight",
     way: (
       <div>
-        Every couple who walks in, will be treated like a King and Queen. Every couple will feel
-        that they are in the right place to complete their family. Every couple who walks in will
-        walk out with a smile.{' '}
+        Every couple who walks in is welcomed warmly, listened to patiently and treated with
+        respect. We want you to feel at ease from the moment you arrive.{' '}
         <span className='font-extrabold text-brandPink4'>
-          We believe that a satisfied client is our best brand evangelist.
+          and to leave every visit knowing exactly what your next step is.
         </span>
       </div>
     ),
@@ -191,13 +190,15 @@ const ggway = [
   },
   {
     id: 10,
-    title: 'Deliver Results',
+    title: 'Deliver on Commitments',
     way: (
       <div>
         At the end of the day,{' '}
-        <span className='font-extrabold text-brandPink4'>results speak louder than words.</span>{' '}
-        Leaders for delivering{' '}
-        <span className='font-extrabold text-brandPink4'>results by going the extra mile.</span>
+        <span className='font-extrabold text-brandPink4'>actions speak louder than words.</span>{' '}
+        Leaders keep their commitments{' '}
+        <span className='font-extrabold text-brandPink4'>
+          to every couple and every colleague, and go the extra mile to do it.
+        </span>
       </div>
     ),
     bgImage: 'https://unsplash.it/640/635',

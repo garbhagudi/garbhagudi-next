@@ -52,7 +52,7 @@ const ContentXtra = () => {
         It's important to note that IUI is usually done in conjunction with ovulation induction
         medications. The{' '}
         <Link href={'/features/success-rates-of-ivf'} className='text-brandPink hover:underline'>
-          success rate for IUI
+          factors that affect IUI outcomes
         </Link>{' '}
         varies depending on several factors, including the woman's age and the cause of infertility.
         It's a relatively simple and low-invasive procedure.
