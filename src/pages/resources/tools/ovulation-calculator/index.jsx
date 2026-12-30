@@ -23,7 +23,7 @@ const IndexPage = () => {
         />
         <meta
           name='description'
-          content='Menstrual periods are different from woman to woman and month to month. Use this calculator to see when you may be ovulating to help find your most fertile days.'
+          content='Ovulation calculator: enter your last period date and cycle length to see your likely fertile window and due date. Questions? Ask a GarbhaGudi fertility specialist.'
         />
 
         {/* Open Graph / Facebook */}
@@ -36,7 +36,7 @@ const IndexPage = () => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Menstrual periods are different from woman to woman and month to month. Use this calculator to see when you may be ovulating to help find your most fertile days.'
+          content='Ovulation calculator: enter your last period date and cycle length to see your likely fertile window and due date. Questions? Ask a GarbhaGudi fertility specialist.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -54,7 +54,7 @@ const IndexPage = () => {
         />
         <meta
           name='twitter:description'
-          content='Menstrual periods are different from woman to woman and month to month. Use this calculator to see when you may be ovulating to help find your most fertile days.'
+          content='Ovulation calculator: enter your last period date and cycle length to see your likely fertile window and due date. Questions? Ask a GarbhaGudi fertility specialist.'
         />
         <meta
           name='twitter:image'
