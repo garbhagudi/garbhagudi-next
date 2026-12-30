@@ -42,21 +42,21 @@ const IndexPage = ({ articles }: Article) => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Fertility Consultants</title>
-        <meta name='title' content='Fertility Consultants | GarbhaGudi IVF Centre' />
+        <title>Fertility Consultants in Bangalore | GarbhaGudi IVF Centre</title>
+        <meta name='title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='Get expert guidance from top fertility-consultants at GarbhaGudi IVF. Personalized care for your parenthood journey. Book a consultation today! .'
+          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation..'
         />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Fertility Consultants | GarbhaGudi IVF Centre' />
+        <meta property='og:title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Get expert guidance from top fertility-consultants at GarbhaGudi IVF. Personalized care for your parenthood journey. Book a consultation today! .'
+          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation. .'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -68,10 +68,10 @@ const IndexPage = ({ articles }: Article) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Fertility Consultants | GarbhaGudi IVF Centre' />
+        <meta name='twitter:title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='twitter:description'
-          content='Get expert guidance from top fertility-consultants at GarbhaGudi IVF. Personalized care for your parenthood journey. Book a consultation today! .'
+          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation. .'
         />
         <meta
           name='twitter:image'
@@ -97,8 +97,7 @@ const IndexPage = ({ articles }: Article) => {
         Fertility Consultants
       </h1>
       <p className='mx-auto max-w-7xl px-1 pt-6 text-center font-content font-semibold'>
-        GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work
-        to help you cherish the golden moment of holding your bundle of joy
+        Not sure which specialist you need? Start here. Our fertility specialists and andrologists start by listening, then read your medical reports and explain your options in plain words.
       </p>
       <div className='mx-auto flex max-w-7xl py-6 sm:py-12'>
         <div className='mx-auto grid grid-cols-1 gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3'>
