@@ -147,11 +147,11 @@ const Iui = () => {
     <div>
       <Head>
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>IUI Treatment in Bangalore: Trusted Fertility Solutions</title>
-        <meta name='title' content='IUI Treatment in Bangalore: Trusted Fertility Solutions ' />
+        <title>IUI Treatment in Bangalore: Process and Fees | GarbhaGudi</title>
+        <meta name='title' content='IUI Treatment in Bangalore: Process and Fees | GarbhaGudi' />
         <meta
           name='description'
-          content='Explore the best IUI treatment in Bangalore at GarbhaGudi IVF Centre. High success rates, affordable costs & expert care. Book a consultation today!'
+          content='Is IUI right for you? See how IUI treatment in Bangalore works at GarbhaGudi, who it may suit and what it costs. Book a consultation with a specialist.'
         />
 
         <script type='application/ld+json' dangerouslySetInnerHTML={addDocJsonLd()} />

@@ -10,18 +10,15 @@ const Banner = () => {
             <h1 className='inline-block'>IUI treatment in Bangalore</h1>
           </div>
           <div className='mt-4 font-content text-base font-semibold'>
-            Where expert fertility care meets state-of-the-art technology.
+            IUI in Bangalore, planned around your reports and explained at every step.
           </div>
           <div className='pt-5 font-content text-base'>
-            Experience the miracle of life with IUI treatment in Bangalore. Nestled in the heart of
-            the city, our state-of-the-art fertility clinic offers hope and a ray of sunshine for
-            couples who are looking to start a family. Our team of{' '}
+            Considering IUI treatment in Bangalore? At GarbhaGudi IVF Centre, our
             <Link href={'/fertility-experts '} className='text-brandPink hover:underline'>
-              expert fertility specialists
+              fertility specialists
             </Link>{' '}
-            and cutting-edge technology will guide you on your journey towards parenthood, every
-            step of the way. Embrace the joy of holding your bundle of love in your arms, with IUI
-            treatment in Bangalore.
+            checks whether IUI suits you, times each step of your cycle and explains what happens
+            and why. Our doctor will explain the risks and whether IUI is right for you.
           </div>
         </div>
         <Link

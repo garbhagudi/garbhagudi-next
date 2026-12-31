@@ -163,7 +163,7 @@ const IndexPage: React.FC = () => {
         <meta name='title' content='Fertility Quotient Calculator | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='Use our Ovulation and Pregnancy Due Date Calculator to track your fertile window & estimate your due date. Plan your pregnancy journey with ease!'
+          content='Check your Fertility Quotient: enter your age, BMI, AMH and AFC for an indicative score out of 100. Then ask a GarbhaGudi fertility specialist what it means for you.'
         />
         {/* Open Graph / Facebook */}
         <meta
@@ -174,7 +174,7 @@ const IndexPage: React.FC = () => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Use our Ovulation and Pregnancy Due Date Calculator to track your fertile window & estimate your due date. Plan your pregnancy journey with ease!'
+          content='Check your Fertility Quotient: enter your age, BMI, AMH and AFC for an indicative score out of 100. Then ask a GarbhaGudi fertility specialist what it means for you.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -190,7 +190,7 @@ const IndexPage: React.FC = () => {
         />
         <meta
           name='twitter:description'
-          content='Use our Ovulation and Pregnancy Due Date Calculator to track your fertile window & estimate your due date. Plan your pregnancy journey with ease!'
+          content='Check your Fertility Quotient: enter your age, BMI, AMH and AFC for an indicative score out of 100. Then ask a GarbhaGudi fertility specialist what it means for you.'
         />
         <meta
           name='twitter:image'

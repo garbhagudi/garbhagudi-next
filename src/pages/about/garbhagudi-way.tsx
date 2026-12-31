@@ -16,11 +16,11 @@ const GGWays = () => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>GarbhaGudi Way | GarbhaGudi</title>
+        <title>The GarbhaGudi Way: Our 11 Guiding Principles | GarbhaGudi IVF Centre</title>
         <meta name='title' content='About | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='How the GarbhaGudi IVF Centre team in works: 11 principles that shape how we welcome couples, take responsibility and act with transparency.'
         />
 
         {/* Breadcrumb Schema */}
@@ -32,12 +32,15 @@ const GGWays = () => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='GarbhaGudi Way | GarbhaGudi IVF Centre' />
+        <meta
+          property='og:title'
+          content='The GarbhaGudi Way: Our 11 Guiding Principles | GarbhaGudi IVF Centre'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='How the GarbhaGudi IVF Centre team in works: 11 principles that shape how we welcome couples, take responsibility and act with transparency.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -52,7 +55,7 @@ const GGWays = () => {
         <meta name='twitter:title' content='GarbhaGudi | GarbhaGudi IVF Centre' />
         <meta
           name='twitter:description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='How the GarbhaGudi IVF Centre team in works: 11 principles that shape how we welcome couples, take responsibility and act with transparency.'
         />
         <meta
           name='twitter:image'

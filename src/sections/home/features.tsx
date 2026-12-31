@@ -8,34 +8,38 @@ import { ImLab } from 'react-icons/im';
 const features = [
   {
     id: 1,
-    name: 'Excellent Success Rate',
+    name: 'A Plan Built According Your Medical  Reports',
     icon: <CiPercent />,
     content: 'GarbhaGudi has one of the highest IVF treatments success rates in the industry.',
     link: '/features/success-rates-of-ivf',
+    imgAlt: 'Treatment planning at GarbhaGudi IVF Centre',
   },
   {
     id: 2,
-    name: 'Top Fertility Specialists',
+    name: 'Specialists for Every Part of Your Care',
     icon: <CiMedicalCase />,
     content:
       'Team of fertility specialists like gynecologists, embryologists, technicians and staff to help you conceive.',
     link: '/fertility-experts',
+    imgAlt: 'GarbhaGudi IVF Centre fertility specialists',
   },
   {
     id: 3,
-    name: 'Affordable Treatments',
+    name: 'Know Your Treatment Costs Before You Begin',
     icon: <BsCurrencyRupee />,
     content:
-      'GarbhaGudi offers Affordable Infertility treatment without any compromise on service or quality of medicines or services',
+      'Every inclusion is explained at your first consultation, before you commit to anything.',
     link: '/features/affordable-treatments',
+    imgAlt: 'IVF laboratory at GarbhaGudi IVF Centre',
   },
   {
     id: 4,
-    name: 'Financing Options',
+    name: 'Pay in Monthly Instalments',
     icon: <CiBank />,
     content:
-      '0% interest for patients when they cannot manage the finances to meet the cost of procedures.',
+      'EMI options are available for selected treatments. Our counsellor explains the terms at your consultation.',
     link: '/features/financing-options',
+    imgAlt: 'Laboratory equipment at GarbhaGudi IVF Centre',
   },
   {
     id: 5,
@@ -44,14 +48,16 @@ const features = [
     content:
       'At GarbhaGudi we are committed to Treating infertility through the holistic mind-body-soul programs.',
     link: '/features/holistic-approach',
+    imgAlt: 'Why couples choose GarbhaGudi IVF Centre in Bangalore',
   },
   {
     id: 6,
-    name: 'Best in Class Facilities',
+    name: 'Scans, Tests and Lab Under One Roof',
     icon: <ImLab />,
     content:
-      'Our IVF Centers in Bangalore are equipped to handle the most challenging cases with state of the art technology at our disposal',
+      'Your scans, tests and embryology lab work happen in-house, so your reports and treatment stay in one place.',
     link: '/features/best-in-class-facilities',
+    imgAlt: 'IVF treatment at GarbhaGudi IVF Centre, Bangalore',
   },
 ];
 

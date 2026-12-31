@@ -39,11 +39,11 @@ const VisionMission = () => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Vision &amp; Mission | GarbhaGudi</title>
+        <title>Vision &amp; Mission | GarbhaGudi IVF Centre</title>
         <meta name='title' content='Vision &amp; Mission | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='GarbhaGudi has served as a beacon of hope to thousands of infertile couples. Our experienced specialists, nurses, & embryologists work to cater for your needs'
+          content='Dr Asha S Vijay founded GarbhaGudi IVF Centre to help couples in Bangalore understand infertility, its treatment and its cost.'
         />
 
         {/* Open Graph / Facebook */}
@@ -53,7 +53,7 @@ const VisionMission = () => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='GarbhaGudi has served as a beacon of hope to thousands of infertile couples. Our experienced specialists, nurses, & embryologists work to cater for your needs'
+          content='Dr Asha S Vijay founded GarbhaGudi IVF Centre to help couples in Bangalore understand infertility, its treatment and its cost.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -68,7 +68,7 @@ const VisionMission = () => {
         <meta name='twitter:title' content=' | GarbhaGudi IVF Centre' />
         <meta
           name='twitter:description'
-          content='GarbhaGudi has served as a beacon of hope to thousands of infertile couples. Our experienced specialists, nurses, & embryologists work to cater for your needs'
+          content='Dr Asha S Vijay founded GarbhaGudi IVF Centre to help couples in Bangalore understand infertility, its treatment and its cost.'
         />
         <meta
           name='twitter:image'
@@ -112,19 +112,10 @@ const VisionMission = () => {
               </div>
 
               <p className='text-brandDark mt-2 text-left font-content text-lg leading-relaxed'>
-                A mission followed by dedication and hard work turns into a vision. Enormous amount
-                of hard work goes into reaching out to more and more people and create an awareness
-                about infertility and{' '}
-                <Link
-                  href='/treatments/best-female-infertility-treatment-in-bangalore'
-                  className='text-gg-500 underline'
-                >
-                  treatments for infertility
-                </Link>
-                . With a vision to help nurture the happiest moments of life, our vision is to reach
-                far and wide, to have GarbhaGudi as a globally renowned health university with
-                superlative success rate, strong scientific approach, ethical values, and humane
-                touch.
+                A mission, followed with dedication and hard work, becomes a vision. Ours is to
+                reach more people with detailed information about infertility and its treatment, and
+                to build GarbhaGudi IVF Centre into a reproductive health university grounded in a
+                strong scientific approach, ethical values and a humane touch.
               </p>
             </div>
             <div className='mb-10 px-4 sm:w-1/2'>
@@ -144,20 +135,14 @@ const VisionMission = () => {
 
               <p className='text-brandDark mt-2 text-left font-content text-lg leading-relaxed'>
                 <Link href='/fertility-experts/dr-asha-s-vijay' className='text-gg-500 underline'>
-                  Dr. Asha S. Vijay
+                  Dr Asha S Vijay (MBBS, DNB (OBG), DGO, PGD-RM&E)
                 </Link>
-                , a post graduate in Obstetrics &amp; Gynecology from the prestigious Bangalore
-                Medical College, started her career with Kidwai Institute of Oncology, Bangalore and
-                subsequently set up her own practice with Sannidhi Multi-Specialty Hospital. In
-                years of her career, she saw the struggle of infertility patients. Her observation
-                of people having{' '}
-                <Link href='/resources/myths-and-facts' className='text-gg-500 underline'>
-                  misconceptions about infertility
-                </Link>{' '}
-                and infertility treatments, cost, and procedure, motivated her to help and guide
-                people with reproductive disorders, who were clueless about the right approach. It
-                was at that time that she started on a mission and the result of such a mission is
-                what GarbhaGudi exists today.
+                completed her postgraduate training in Obstetrics & Gynaecology at Bangalore Medical
+                College. She began her career at Kidwai Institute of Oncology, Bangalore, and later
+                set up her own practice at Sannidhi Multi-Specialty Hospital. Over the years she saw
+                how many infertility patients struggled, and how many had no one to explain the
+                condition, its treatment, its cost or its procedures. She set out to change that.
+                GarbhaGud IVF Centre is the result of that mission.
               </p>
             </div>
           </div>

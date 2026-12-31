@@ -8,10 +8,6 @@ const EventDetails = dynamic(() => import('sections/LandingPages/yoga/eventDetai
   ssr: false,
 });
 const Curriculum = dynamic(() => import('sections/LandingPages/yoga/curriculum'), { ssr: false });
-const AboutDoctors = dynamic(() => import('sections/LandingPages/yoga/aboutDoctors'), {
-  ssr: false,
-});
-const Testimonial = dynamic(() => import('sections/LandingPages/yoga/testimonial'), { ssr: false });
 const Faq = dynamic(() => import('sections/LandingPages/yoga/faq'), { ssr: false });
 const Register = dynamic(() => import('sections/LandingPages/yoga/register'), { ssr: false });
 const MobileFooter = dynamic(() => import('sections/LandingPages/yoga/mobileFooter'), {
@@ -26,25 +22,22 @@ const Yoga: NextPage = () => {
   return (
     <>
       <Head>
-        <title>
-          Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF
-          Centre
-        </title>
+        <title>Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre</title>
         <meta
           name='description'
-          content='Join us for week of Transformative Week of Wellness, Awareness & Inner Balance | Register | Join the WhatsApp Group to get updates'
+          content='Swasthya Sapthaha by GarbhaGudi IVF Centre: 7 days of yoga, diet and acupressure sessions in English and Kannada. Register and join the WhatsApp group.'
         />
         <meta
           name='title'
-          content='Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF Centre'
+          content='Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre'
         />
         <meta
           name='og:title'
-          content='Swasthya Sapthaha | One Week of Wellness, Awareness & Inner Balance | GarbhaGudi IVF Centre'
+          content='Swasthya Sapthaha: 7-Day Yoga & Wellness | GarbhaGudi IVF Centre'
         />
         <meta
           name='og:description'
-          content='Join us for week of Transformative Week of Wellness, Awareness & Inner Balance | Register | Join the WhatsApp Group to get updates'
+          content='Swasthya Sapthaha by GarbhaGudi IVF Centre: 7 days of yoga, diet and acupressure sessions in English and Kannada. Register and join the WhatsApp group.'
         />
         <meta
           property='og:image'
@@ -62,8 +55,8 @@ const Yoga: NextPage = () => {
       <Benefits />
       <Curriculum />
       <RecordedSessions />
-      <AboutDoctors />
-      <Testimonial />
+      {/* <AboutDoctors /> */}
+      {/* <Testimonial /> */}
       <Faq />
       <Register />
       <MobileFooter />

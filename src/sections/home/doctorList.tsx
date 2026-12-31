@@ -84,9 +84,9 @@ const DoctorList = (doctorList: doctorListProps) => {
                 Meet our Fertility Experts
               </h2>
               <p className='text-md font-content text-gray-800 dark:text-gray-200'>
-                Our team of IVF specialists in Bangalore have been known for their extensive
-                clinical experience and research contributions and their success in treating the
-                most challenging fertility cases.
+                Meet the people who will plan your care: fertility specialists, embryologists,
+                andrologists, yoga therapists and a psychiatric consultant. Every profile lists
+                their qualifications and registration number.
               </p>
             </div>
             {/* Tabs for Categories */}

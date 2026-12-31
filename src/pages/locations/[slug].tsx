@@ -211,6 +211,15 @@ export const getStaticProps = async ({ params }) => {
     },
   });
 
+  if (!data?.branch) {
+    return {
+      redirect: {
+        destination: '/locations',
+        permanent: false,
+      },
+    };
+  }
+
   return {
     props: {
       branch: data.branch,

@@ -80,7 +80,7 @@ const CoreVision = () => {
                     to the rules of mother Nature.
                   </li>
                   <li>Priority to patients, people and partners</li>
-                  <li>Hire the best people, train them and retain them</li>
+                  <li>Hire skilled people, train them well and keep them with us</li>
                   <li>
                     Commitment to social responsibility in terms of treatments and costs to those
                     who cannot afford treatments.
@@ -93,9 +93,8 @@ const CoreVision = () => {
                   Vision
                 </p>
                 <p className='font-content italic text-gray-800 dark:text-gray-200'>
-                  &quot;My GarbhaGudi shall be a globally renowned reproductive health university,
-                  having superlative success rates, due to strong scientific approach, ethical
-                  values and humane touch&quot;
+                  &quot;My GarbhaGudi shall be a reproductive health university, grounded in sound
+                  science, ethical values and a humane touch&quot;
                 </p>
               </div>
             </div>

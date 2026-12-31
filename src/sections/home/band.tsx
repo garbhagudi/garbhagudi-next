@@ -10,8 +10,8 @@ const Band = () => {
           <span className='text-brandPurpleDark dark:text-brandPurple2'> ಕರುಳಿನಾ ಕುಡಿ </span>{' '}
         </div>{' '}
         <div className='block md:inline-block'>
-          <span className='text-brandPink dark:text-gg-400'>ನಿಮ್ಮ ಕನಸನ್ನು ನನಸಾಗಿಸುತ್ತದೆ</span>{' '}
-          <span className='text-brandPurpleDark dark:text-brandPurple2'> ಗರ್ಭಗುಡಿ </span>
+          <span className='text-brandPink dark:text-gg-400'>ನಿಮ್ಮ ಪ್ರತಿ ಹೆಜ್ಜೆಯಲ್ಲೂ</span>{' '}
+          <span className='text-brandPurpleDark dark:text-brandPurple2'> ಜೊತೆಗಿರುವ ಗರ್ಭಗುಡಿ </span>
         </div>
       </div>
       <div className='pt-4 text-center'>

@@ -338,12 +338,14 @@ export default function FertilityForm() {
       <Head>
         {/* Primary Tags */}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Egg Freezing Quiz | Know Your Options | GarbhaGudi IVF</title>
-        <meta name='title' content={'Egg Freezing Quiz | Know Your Options | GarbhaGudi IVF'} />
+        <title>Egg Freezing Quiz | Check Your Eligibility | GarbhaGudi IVF</title>
+        <meta
+          name='title'
+          content={'Egg Freezing Quiz | Check Your Eligibility | GarbhaGudi IVF'}
+        />
         <meta
           name='description'
-          content='Take our Egg Freezing Quiz to assess your fertility options! Learn about IVF treatment and egg preservation. Take the first step toward parenthood!
-'
+          content='Take the GarbhaGudi Egg Freezing Quiz: a few questions on your health and lifestyle to help you plan your next conversation with a fertility specialist.'
         />
         <meta property='og:title' content="Egg Freezing Quiz – Find Out If It's Right for You" />
         <meta
@@ -358,11 +360,11 @@ export default function FertilityForm() {
         <meta name='twitter:site' content='@garbhagudiivf' />
         <meta
           name='twitter:title'
-          content={'Egg Freezing Quiz | Know Your Options | GarbhaGudi IVF'}
+          content={'Egg Freezing Quiz | Check Your Eligibility | GarbhaGudi IVF'}
         />
         <meta
           name='twitter:description'
-          content='Take our Egg Freezing Quiz to assess your fertility options! Learn about IVF treatment and egg preservation. Take the first step toward parenthood!
+          content='Take the GarbhaGudi Egg Freezing Quiz: a few questions on your health and lifestyle to help you plan your next conversation with a fertility specialist.
 '
         />
       </Head>

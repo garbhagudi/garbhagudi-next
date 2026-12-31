@@ -21,14 +21,14 @@ const IndexPage = () => {
       <Head>
         {/* Primary Tags */}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>GG CARE - Committed to Couple Delight</title>
+        <title>GG Care: Appointments, Support and Centres | GarbhaGudi IVF Centre</title>
         <meta
           name='title'
-          content='GG CARE - Committed to Couple Delight | GarbhaGudi IVF Centre'
+          content='GG Care: Appointments, Support and Centres | GarbhaGudi IVF Centre'
         />
         <meta
           name='description'
-          content='To book an appointment for your Fertility and IVF treatment in GarbhaGudi, you can contact on 9108910832 or you can also Email us on dreams@garbhagudi.com.'
+          content='Book a consultation or call for an appointment +91 9108910832. or find your nearest GarbhaGudi IVF Centre. Chat online or email dreams@garbhagudi.com.'
         />
 
         {/* Breadcrumb Schema */}

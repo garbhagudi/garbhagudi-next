@@ -18,11 +18,16 @@ const Locations = ({ branches }) => {
       <Head>
         {/* Primary Tags */}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Locations | GarbhaGudi IVF Centre</title>
-        <meta name='title' content='Locations | GarbhaGudi IVF Centre' />
+        <title>
+          IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre
+        </title>
+        <meta
+          name='title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre'
+        />
         <meta
           name='description'
-          content='GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work to help you cherish the golden moment of holding your bundle of joy'
+          content='Find a GarbhaGudi IVF Centre near you: 10 centres across Bangalore, Davanagere and Hosur. See each address and Book a consultation or call for an appointment +91 9108910832.'
         />
 
         {/* Breadcrumb Schema */}
@@ -34,24 +39,30 @@ const Locations = ({ branches }) => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Locations | GarbhaGudi IVF Centrea' />
+        <meta
+          property='og:title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centrea'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work to help you cherish the golden moment of holding your bundle of joy'
+          content='Find a GarbhaGudi IVF Centre near you: 10 centres across Bangalore, Davanagere and Hosur. See each address and Book a consultation or call for an appointment +91 9108910832.'
         />
         <meta property='og:type' content='website' />
         <meta
           property='og:image'
-          content='GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work to help you cherish the golden moment of holding your bundle of joy'
+          content='Find a GarbhaGudi IVF Centre near you: 10 centres across Bangalore, Davanagere and Hosur. See each address and Book a consultation or call for an appointment +91 9108910832.'
         />
 
         {/* Twitter*/}
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Locations | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='IVF and Fertility Centres in Bangalore, Davanagere & Hosur | GarbhaGudi IVF Centre'
+        />
         <meta
           name='twitter:description'
           content='GarbhaGudi is a place where dreams come alive, hopes never fade, and possibilities never end. We ceaselessly work to help you cherish the golden moment of holding your little bundles of joy.'
@@ -66,7 +77,7 @@ const Locations = ({ branches }) => {
       <div className=''>
         <Banner branchTitle={''} />
         <h1 className='pt-10 text-center font-heading text-3xl font-bold lg:pt-16 lg:text-4xl'>
-          Our Branches
+          Find a Centre Near You
         </h1>
         <div className='mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 py-10 lg:py-16'>
           {branches.map((items) => (
@@ -80,7 +91,7 @@ const Locations = ({ branches }) => {
                   <Image
                     quality={50}
                     src={items?.branchPictureUrl}
-                    alt={items?.title}
+                    alt='GarbhaGudi IVF Centre, locations'
                     width={480}
                     height={100}
                     className='h-80 overflow-hidden transition-all duration-500 hover:scale-125'

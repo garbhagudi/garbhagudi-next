@@ -13,9 +13,6 @@ import baseRichTextRenderers from 'components/richTextRenderers';
 const Cta = dynamic(() => import('sections/gg-care/cta'), { ssr: false });
 const Share = dynamic(() => import('components/share'), { ssr: false });
 const FAQs = dynamic(() => import('components/FAQs'), { ssr: false });
-const VideoTestimonials = dynamic(() => import('sections/fertility-experts/videoTestimonials'), {
-  ssr: false,
-});
 const AccordionSection = dynamic(() => import('sections/accordianSection/accordionSection'), {
   ssr: false,
 });
@@ -27,6 +24,7 @@ export const getStaticProps = async ({ params }) => {
           id
           name
           metaTitle
+          metaDescription
           location {
             title
             slug
@@ -140,6 +138,7 @@ const appointmentLink = (doctor) =>
 const Doctor = ({ doctor, accordionSections }) => {
   const router = useRouter();
   const defaultMetaTile = `${doctor?.name} | ${doctor?.designation} | ${doctor?.location[0]?.title} | GarbhaGudi `;
+  const metaDescription = doctor?.metaDescription || doctor?.bio?.text?.slice(0, 160);
   function addDocJsonLd() {
     if (!doctor?.docJsonLd) return { __html: '' };
     const jsonLD =
@@ -194,7 +193,7 @@ const Doctor = ({ doctor, accordionSections }) => {
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <title>{doctor?.metaTitle || defaultMetaTile}</title>
         <meta name='title' content={doctor?.metaTitle || defaultMetaTile} />
-        <meta name='description' content={doctor?.bio?.text?.slice(0, 160)} />
+        <meta name='description' content={metaDescription} />
 
         <script
           type='application/ld+json'
@@ -212,7 +211,7 @@ const Doctor = ({ doctor, accordionSections }) => {
         <meta property='og:title' content={doctor?.metaTitle || defaultMetaTile} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
-        <meta property='og:description' content={doctor?.bio?.text?.slice(0, 160)} />
+        <meta property='og:description' content={metaDescription} />
         <meta property='og:type' content='website' />
         <meta property='og:image' content={doctor?.image?.url} />
 
@@ -221,7 +220,7 @@ const Doctor = ({ doctor, accordionSections }) => {
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
         <meta name='twitter:title' content={doctor?.metaTitle || defaultMetaTile} />
-        <meta name='twitter:description' content={doctor?.bio?.text?.slice(0, 160)} />
+        <meta name='twitter:description' content={metaDescription} />
         <meta name='twitter:image' content={doctor?.image?.url} />
       </Head>
       <BreadCrumbs
@@ -386,7 +385,7 @@ const Doctor = ({ doctor, accordionSections }) => {
                                                     target='_blank'
                                                     rel='noreferrer'
                                                   >
-                                                    Book Now
+                                                    Book an appointment
                                                   </a>
                                                 </button>
                                               </div>
@@ -492,11 +491,11 @@ const Doctor = ({ doctor, accordionSections }) => {
                   {doctor?.blogs && doctor?.blogs?.length > 0 && (
                     <BlogsSnip posts={doctor?.blogs} slug={doctor?.slug} />
                   )}
-                  {doctor?.videoTestimonials?.length > 0 && (
+                  {/* {doctor?.videoTestimonials?.length > 0 && (
                     <div className='my-5'>
                       <VideoTestimonials testimonials={doctor?.videoTestimonials} />
                     </div>
-                  )}
+                  )} */}
                   <Share pinmedia={doctor?.image?.url} />
                 </div>
               </div>

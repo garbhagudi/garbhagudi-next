@@ -32,11 +32,11 @@ const IndexPage = ({ treatments }: TreatmentProps) => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Treatment | GarbhaGudi IVF Centre</title>
-        <meta name='title' content='Treatment | GarbhaGudi IVF Centre' />
+        <title>Fertility Treatments in Bangalore | GarbhaGudi IVF Centre</title>
+        <meta name='title' content='Fertility Treatments in Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='Treatment options, procedure details and advanced treatment options for male and female infertility treatment available at GarbhaGudi'
+          content='Compare fertility treatments in Bangalore: IVF, ICSI, IUI, hysteroscopy and frozen embryo transfer. See what each involves, then book a consultation.'
         />
 
         {/* Breadcrumb Schema */}
@@ -53,7 +53,7 @@ const IndexPage = ({ treatments }: TreatmentProps) => {
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Treatment options, procedure details and advanced treatment options for male and female infertility treatment available at GarbhaGudi'
+          content='Compare fertility treatments in Bangalore: IVF, ICSI, IUI, hysteroscopy and frozen embryo transfer. See what each involves, then book a consultation.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -68,7 +68,7 @@ const IndexPage = ({ treatments }: TreatmentProps) => {
         <meta name='twitter:title' content='Treatment | GarbhaGudi IVF Centre' />
         <meta
           name='twitter:description'
-          content='Treatment options, procedure details and advanced treatment options for male and female infertility treatment available at GarbhaGudi'
+          content='Compare fertility treatments in Bangalore: IVF, ICSI, IUI, hysteroscopy and frozen embryo transfer. See what each involves, then book a consultation.'
         />
         <meta
           name='twitter:image'
@@ -86,7 +86,9 @@ const IndexPage = ({ treatments }: TreatmentProps) => {
         text4={''}
       />
       <div className='mx-auto max-w-7xl'>
-        <h1 className='pt-12 text-center font-heading text-4xl font-semibold'>Treatment Options</h1>
+        <h1 className='pt-12 text-center font-heading text-4xl font-semibold'>
+          Fertility Treatment Options in Bangalore
+        </h1>
         <div className='w-full max-w-7xl px-2 py-16 sm:px-0'>
           <TabGroup>
             <TabList className={'flex space-x-1 rounded-xl bg-brandPink p-1'}>

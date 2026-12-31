@@ -84,12 +84,12 @@ const Data = [
   },
   {
     id: 5,
-    q: 'What is the success rate of IUI?',
+    q: 'What affects the outcome of IUI?',
     a: (
       <div>
-        The success rate of IUI is typically around 10-20% per cycle, but it can vary depending on
-        many factors such as the woman's age, the cause of infertility and the overall health of the
-        sperm
+        Results vary from person to person and depend on factors such as the woman's age, the cause
+        of infertility and whether ovulation medicines are used. Your doctor will explain what your
+        reports mean for you.
       </div>
     ),
   },

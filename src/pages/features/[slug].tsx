@@ -18,6 +18,7 @@ export const getStaticProps = async ({ params }) => {
       query ($slug: String!) {
         valueAddedService(where: { slug: $slug }) {
           title
+          metaTitle
           slug
           metaDescription
           image {
@@ -73,7 +74,8 @@ export const getStaticPaths = async () => {
 };
 
 const Vas = ({ valueAddedService }) => {
-  const title = `${valueAddedService?.title} | GarbhaGudi IVF Centre}`;
+  const title =
+    valueAddedService?.metaTitle || `${valueAddedService?.title} | GarbhaGudi IVF Centre`;
   const desc = `${valueAddedService?.content?.text?.slice(0, 169) || ''}`;
   const image = `${valueAddedService?.image?.url}`;
   function addBreadcrumbsJsonLd() {
@@ -108,6 +110,7 @@ const Vas = ({ valueAddedService }) => {
     <main className='bg-white py-16 dark:bg-gray-800'>
       <Head>
         <title>{title}</title>
+        <meta name='title' content={title} />
         <meta name='description' content={valueAddedService?.metaDescription} />
         <meta property='og:title' content={title} />
         <meta property='og:description' content={desc} />

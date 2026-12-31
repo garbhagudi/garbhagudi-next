@@ -26,6 +26,8 @@ export const getStaticProps = async ({ params }) => {
             raw
             text
           }
+          metaTitle
+          metaDescription
         }
       }
     `,
@@ -143,7 +145,9 @@ const Blog = ({ cause }) => {
     };
   }
 
-  const title = `${cause?.title} | GarbhaGudi`;
+  const title = cause?.metaTitle || `${cause?.title} | GarbhaGudi`;
+  const ogTitle = cause?.metaTitle || `${cause?.title} | GarbhaGudi IVF Centre`;
+  const description = cause?.metaDescription || cause?.content?.text?.slice(0, 160);
   return (
     <div>
       <Head>
@@ -152,15 +156,15 @@ const Blog = ({ cause }) => {
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <meta name='robots' content='noindex, nofollow' />
         <title>{title}</title>
-        <meta name='title' content={`${cause?.title} | GarbhaGudi IVF Centre`} />
-        <meta name='description' content={cause?.content?.text.slice(0, 160)} />
+        <meta name='title' content={ogTitle} />
+        <meta name='description' content={description} />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content={`${cause?.title} | GarbhaGudi IVF Centre`} />
+        <meta property='og:title' content={ogTitle} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
-        <meta property='og:description' content={cause?.content?.text.slice(0, 160)} />
+        <meta property='og:description' content={description} />
         <meta property='og:type' content='website' />
         <meta property='og:image' content={cause?.image?.url} />
 
@@ -168,8 +172,8 @@ const Blog = ({ cause }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={`${cause?.title} | GarbhaGudi IVF Centre`} />
-        <meta name='twitter:description' content={cause?.content?.text.slice(0, 160)} />
+        <meta name='twitter:title' content={ogTitle} />
+        <meta name='twitter:description' content={description} />
         <meta name='twitter:image' content={cause?.image?.url} />
 
         {/* Ld+JSON Data */}

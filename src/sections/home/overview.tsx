@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+// import Link from 'next/link';
 
 const Overview = () => {
   return (
@@ -65,15 +65,9 @@ const Overview = () => {
                       <path d='M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z' />
                     </svg>
                     <p className='relative font-content text-sm font-semibold italic'>
-                      GarbhaGudi is a world-class organization built on a solid set of value
-                      systems, efficient processes, visionary leaders and technological forays. Most
-                      importantly, with a fantastic team of doctors, embryologists and staff. <br />
-                      <br /> The centre has been instrumental in creating happy endings in more than
-                      15000 + couples’ lives by ensuring they have their biological child. With our
-                      strong team of experts and cutting-edge medical technologies, GarbhaGudi has
-                      achieved high success rates in the field of infertility. We remain dedicated
-                      to our vision and leave no stone unturned to ensure that the couple can take
-                      home a healthy baby and enjoy parenthood
+                      Fertility treatment asks a lot of a couple. At GarbhaGudi IVF centre, our
+                      fertility doctors, embryologists and staff plan each step together and explain
+                      it in detail, so you can make every decision with full information.
                     </p>
                   </div>
 
@@ -95,20 +89,9 @@ const Overview = () => {
             </h2>
             <div className='mt-3 font-content text-base text-gray-800 dark:text-gray-200 sm:mt-5 sm:text-xl lg:text-lg xl:text-base'>
               <p className='text-md lg:text-lg'>
-                Spanning over a decade, GarbhaGudi has served as a beacon of hope to thousands of
-                infertile couples. Our experienced and dedicated specialists, nurses, and
-                embryologists work to cater for your needs and respond to them quickly,
-                professionally and warmly. <br />
-                <br />
-                GarbhaGudi{' '}
-                <Link href={'/'} className='text-gg-500 hover:underline dark:text-gg-400'>
-                  IVF Hospital in Bangalore
-                </Link>{' '}
-                was founded in 2011, our pioneering work has led to the progression and
-                implementation of the latest medical technologies and methods to overcome female and
-                male infertility. Our centre has been helping couples from every corner of the
-                world, to fulfil their ardent desire to have a baby. It is our sincere wish that you
-                will be our next success story.
+                Since 2011, GarbhaGudi IVF Centre fertility specialists, nurses and embryologists
+                have cared for couples facing female and male infertility. Expect appropriate
+                answers, quick responses and a team that treats you warmly at every visit.
               </p>
             </div>
           </div>

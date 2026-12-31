@@ -20,11 +20,11 @@ const Overview = ({ directors }) => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>About | GarbhaGudi</title>
-        <meta name='title' content='About | GarbhaGudi IVF Centre' />
+        <title>About GarbhaGudi IVF Centre: Fertility Care Since 2011</title>
+        <meta name='title' content='About GarbhaGudi IVF Centre: Fertility Care Since 2011' />
         <meta
           name='description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='Founded in 2011 by Dr Asha S Vijay, GarbhaGudi IVF Centre has 10 fertility centres in Karnataka and Tamil Nadu. Meet our founders and read our values.'
         />
 
         {/* Breadcrumb Schema */}
@@ -36,12 +36,15 @@ const Overview = ({ directors }) => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='About | GarbhaGudi IVF Centre' />
+        <meta
+          property='og:title'
+          content='About GarbhaGudi IVF Centre: Fertility Care Since 2011'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='Founded in 2011 by Dr Asha S Vijay, GarbhaGudi IVF Centre has 10 fertility centres in Karnataka and Tamil Nadu. Meet our founders and read our values.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -53,10 +56,13 @@ const Overview = ({ directors }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='About | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='About GarbhaGudi IVF Centre: Fertility Care Since 2011'
+        />
         <meta
           name='twitter:description'
-          content='GarbhaGudi is a chain of new generation infertility treatment hospitals equipped with state-of-the-art cutting-edge technology to address infertility.'
+          content='Founded in 2011 by Dr Asha S Vijay, GarbhaGudi IVF Centre has 10 fertility centres in Karnataka and Tamil Nadu. Meet our founders and read our values.'
         />
         <meta
           name='twitter:image'

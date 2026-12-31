@@ -16,6 +16,11 @@ export const getStaticProps = async ({ params }) => {
     query: gql`
       query ($slug: String!) {
         career(where: { slug: $slug }) {
+          title
+          slug
+          metaTitle
+          metaDescription
+          imageAlt
           position
           jobDescription {
             raw
@@ -74,7 +79,10 @@ const Career = ({ career }) => {
     return <Loading />;
   }
 
-  const title = `${career.position}`;
+  const defaultDescription =
+    'We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!';
+  const metaTitle = career?.metaTitle || `${career?.position} | GarbhaGudi IVF Centre`;
+  const metaDescription = career?.metaDescription || defaultDescription;
 
   function addBreadcrumbsJsonLd() {
     return {
@@ -117,22 +125,16 @@ const Career = ({ career }) => {
         />
         <link rel='preload' href={career?.image?.url} as='image' />
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>{title}</title>
-        <meta name='title' content=' | GarbhaGudi IVF Centre' />
-        <meta
-          name='description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
-        />
+        <title>{metaTitle}</title>
+        <meta name='title' content={metaTitle} />
+        <meta name='description' content={metaDescription} />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content={`${career?.position}| GarbhaGudi IVF Centre`} />
+        <meta property='og:title' content={metaTitle} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
-        <meta
-          property='og:description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
-        />
+        <meta property='og:description' content={metaDescription} />
         <meta property='og:type' content='website' />
         <meta
           property='og:image'
@@ -143,11 +145,8 @@ const Career = ({ career }) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={`${career?.position}| GarbhaGudi IVF Centre`} />
-        <meta
-          name='twitter:description'
-          content='We’re all on a mission to transform the way infertility is treated. If you feel that you need an organization where you can do your best work, call us now!'
-        />
+        <meta name='twitter:title' content={metaTitle} />
+        <meta name='twitter:description' content={metaDescription} />
         <meta
           name='twitter:image'
           content='https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cms8v87su57o607pl1ryd58m2'
@@ -175,7 +174,7 @@ const Career = ({ career }) => {
           <div className='mx-auto max-w-7xl'>
             <div>
               <h1 className='py-6 text-center font-heading text-2xl font-bold sm:text-4xl'>
-                GarbhaGudi – Certified Healthy Workplace
+                {career?.title || 'GarbhaGudi – Certified Healthy Workplace'}
               </h1>
               <Link href='/about/awards-and-accolades/garbhagudi-certified-healthy-workplace'>
                 <div>
@@ -197,7 +196,7 @@ const Career = ({ career }) => {
                   <Image
                     quality={85}
                     src={career?.image?.url}
-                    alt={career?.position}
+                    alt={career?.imageAlt || career?.position}
                     className='h-44 w-44 rounded-full'
                     width={176}
                     height={176}

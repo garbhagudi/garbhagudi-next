@@ -63,11 +63,16 @@ const IndexPage = ({ branches }: Branches) => {
         <link rel='preconnect' href='https://ap-south-1.graphassets.com' />
         <link rel='preconnect' href='https://maps.googleapis.com' />
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Best IVF Specialist in Bangalore</title>
-        <meta name='title' content='Best IVF Specialist in Bangalore' />
+        <title>IVF Specialists in Bangalore: Meet the Team | GarbhaGudi IVF Centre</title>
+        <meta
+          name='title'
+          content='IVF Specialists in Bangalore: Meet the Team | GarbhaGudi IVF Centre'
+        />
         <meta
           name='description'
-          content='GarbhaGudi Hospital has the best team of highly experienced IVF doctors in Bangalore. Our Ivf specialists provide a High Success Rate. Book an appointment with the best IVF doctors in Bangalore today!'
+          content={
+            "Looking for an IVF specialist in Bangalore? See each GarbhaGudi fertility doctor's qualifications, languages and centre, then book an appointment for a consultation  that suits you or call +91 9108 9108 32"
+          }
         />
 
         {/* Open Graph / Facebook */}
@@ -117,11 +122,12 @@ const IndexPage = ({ branches }: Branches) => {
       />
       <div className='mx-auto max-w-7xl'>
         <h1 className='pt-12 text-center font-heading text-4xl font-semibold'>
-          Our Fertility Experts
+          Meet Our Fertility Specialists in Bangalore
         </h1>
         <p className='text-md text-brandDark mx-auto mt-4 max-w-4xl text-center font-content'>
-          Our team of fertility specialists are known for their extensive clinical experience and
-          research contributions and their success in treating the most challenging fertility cases.
+          Choose the fertility doctor who is right for you. Each profile lists their qualifications,
+          registration number, the languages they speak and the centre where they consult, so you
+          know who you are meeting before you book.
         </p>
         <div className='w-full max-w-7xl px-2 py-16 sm:px-0'>
           <TabGroup>

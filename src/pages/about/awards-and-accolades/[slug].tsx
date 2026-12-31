@@ -30,6 +30,8 @@ interface AwardProps {
       text: string;
     };
     title: string;
+    metaTitle: string | null;
+    metaDescription: string | null;
   };
 }
 
@@ -56,6 +58,8 @@ export const getStaticProps = async ({ params }) => {
             text
           }
           title
+          metaTitle
+          metaDescription
         }
       }
     `,
@@ -99,7 +103,8 @@ export const getStaticPaths = async () => {
 
 const AwardPage = ({ award }: AwardProps) => {
   const router = useRouter();
-  const title = `${award?.title}`;
+  const title = award?.metaTitle || `${award?.title}`;
+  const description = award?.metaDescription || award?.content?.text.slice(0, 160);
   if (router.isFallback) {
     return <Loading />;
   }
@@ -145,19 +150,19 @@ const AwardPage = ({ award }: AwardProps) => {
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <title>{title}</title>
         <meta name='title' content={title} />
-        <meta name='description' content={award?.content?.text.slice(0, 160)} />
+        <meta name='description' content={description} />
         {/* Open Graph / Facebook */}
-        <meta property='og:title' content={award?.title} />
+        <meta property='og:title' content={title} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
-        <meta property='og:description' content={award?.content?.text.slice(0, 160)} />
+        <meta property='og:description' content={description} />
         <meta property='og:type' content='article' />
         <meta property='og:image' content={award?.image?.url} />
         {/* Twitter*/}
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={`${award?.title} | GarbhaGudi`} />
-        <meta name='twitter:description' content={award?.content?.text.slice(0, 160)} />
+        <meta name='twitter:title' content={award?.metaTitle || `${award?.title} | GarbhaGudi`} />
+        <meta name='twitter:description' content={description} />
         <meta name='twitter:image' content={award?.image?.url} />
 
         {/* Ld+JSON Data */}

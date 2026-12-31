@@ -31,11 +31,11 @@ const IndexPage = ({ articles }: Article) => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Fertility Centre</title>
-        <meta name='title' content='Fertility Centre | GarbhaGudi IVF Centre' />
+        <title>Fertility Centre in Bangalore | GarbhaGudi IVF Centre</title>
+        <meta name='title' content='Fertility Centre in Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='Discover advanced fertility care at GarbhaGudi Fertility Center. Expert doctors, modern treatments & compassionate support. Book your appointment today!'
+          content='Explore IVF, IUI and male fertility care at GarbhaGudi IVF Centre, meet a fertility specialist and Book a consultation or call for an appointment +91 9108910832.'
         />
 
         {/* Breadcrumb Schema */}
@@ -47,12 +47,12 @@ const IndexPage = ({ articles }: Article) => {
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Fertility Centre | GarbhaGudi IVF Centre' />
+        <meta property='og:title' content='Fertility Centre in Bangalore | GarbhaGudi IVF Centre' />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Discover advanced fertility care at GarbhaGudi Fertility Center. Expert doctors, modern treatments & compassionate support. Book your appointment today!'
+          content='Explore IVF, IUI and male fertility care at GarbhaGudi IVF Centre, meet a fertility specialist and Book a consultation or call for an appointment +91 9108910832.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -64,10 +64,13 @@ const IndexPage = ({ articles }: Article) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Fertility Centre | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='Fertility Centre in Bangalore | GarbhaGudi IVF Centre'
+        />
         <meta
           name='twitter:description'
-          content='Discover advanced fertility care at GarbhaGudi Fertility Center. Expert doctors, modern treatments & compassionate support. Book your appointment today!'
+          content='Explore IVF, IUI and male fertility care at GarbhaGudi IVF Centre, meet a fertility specialist and Book a consultation or call for an appointment +91 9108910832.'
         />
         <meta
           name='twitter:image'
@@ -76,11 +79,12 @@ const IndexPage = ({ articles }: Article) => {
       </Head>
       <BreadCrumbs text1='Fertility Center' link1='/fertility-center' text2='' link2='' />
       <h1 className='mx-auto max-w-7xl pt-12 text-center font-heading text-4xl font-semibold'>
-        Fertility Center
+        Fertility Centre in Bangalore
       </h1>
       <p className='mx-auto max-w-7xl px-1 pt-6 text-center font-content font-semibold'>
-        GarbhaGudi is where dreams come alive, hopes never fade and possibilities never end. We work
-        to help you cherish the golden moment of holding your bundle of joy
+        Just starting to ask questions, or ready to plan fertility treatment? Choose the service you
+        need below. At GarbhaGud IVF Centre, a fertility specialist reads your medical reports and
+        walks you through each option.
       </p>
       <div className='mx-auto flex max-w-7xl py-6 sm:py-12'>
         <div className='mx-auto grid grid-cols-1 gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3'>

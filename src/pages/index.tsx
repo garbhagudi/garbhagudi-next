@@ -99,14 +99,11 @@ const Home = ({ data }) => {
         {/* Primary Tags */}
 
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Best IVF Centre in Bangalore | IVF Hospital in Bangalore - GarbhaGudi</title>
-        <meta
-          name='title'
-          content='Best IVF Centre in Bangalore | IVF Hospital in Bangalore - GarbhaGudi'
-        />
+        <title>IVF Centre in Bangalore since 2011 | GarbhaGudi IVF Centre</title>
+        <meta name='title' content='IVF Centre in Bangalore since 2011 | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='GarbhaGudi is one of the best IVF Clinic in Bangalore with a high success rate for IVF / infertility treatment. Book a Consultation now with the best IVF hospital in Bangalore.'
+          content='Planning IVF in Bangalore? Meet a GarbhaGudi fertility specialist, get every option explained clearly and plan your next step with confidence.'
         />
         <link rel='canonical' href='https://www.garbhagudi.com/' />
         {/* Ld+JSON Data */}

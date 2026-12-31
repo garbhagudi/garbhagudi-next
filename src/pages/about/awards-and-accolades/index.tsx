@@ -77,21 +77,21 @@ const Awards = ({ award }: Award) => {
         {/* Primary Tags */}
         <link rel='dns-prefetch' href='https://media.graphassets.com' />
         <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <title>Awards &amp; Accolades GarbhaGudi IVF Centre</title>
-        <meta name='title' content={`Awards & Accolades GarbhaGudi IVF Centre`} />
+        <title>Awards &amp; Certifications | GarbhaGudi IVF Centre</title>
+        <meta name='title' content={`Awards & Certifications | GarbhaGudi IVF Centre`} />
         <meta
           name='description'
-          content="Explore GarbhaGudi IVF's Awards and Accolades for excellence in fertility care. Celebrating our milestones in patient success. Discover More!"
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content={`Awards & Accolades GarbhaGudi IVF Centre`} />
+        <meta property='og:title' content={`Awards & Certifications | GarbhaGudi IVF Centre`} />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content="Explore GarbhaGudi IVF's Awards and Accolades for excellence in fertility care. Celebrating our milestones in patient success. Discover More!"
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
         <meta property='og:type' content='website' />
         <meta
@@ -103,10 +103,10 @@ const Awards = ({ award }: Award) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content={`Awards & Accolades GarbhaGudi IVF Centre`} />
+        <meta name='twitter:title' content={`Awards & Certifications | GarbhaGudi IVF Centre`} />
         <meta
           name='twitter:description'
-          content="Explore GarbhaGudi IVF's Awards and Accolades for excellence in fertility care. Celebrating our milestones in patient success. Discover More!"
+          content='See the awards and certifications GarbhaGudi IVF Centre has received, with the awarding body and year for each. Talk to our team to learn more.'
         />
         <meta
           name='twitter:image'
