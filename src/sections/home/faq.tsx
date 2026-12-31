@@ -38,9 +38,9 @@ const data = [
   },
   {
     id: 2,
-    Question: 'Which IVF clinic has the highest success rate in Bangalore?',
+    Question: 'What should I look for in an IVF clinic in Bangalore?',
     Answer:
-      "GarbhaGudi IVF Centre has a high success rate, with many of our patients achieving successful pregnancies. However, it's important to note that success rates can vary depending on individual factors.",
+      'Check that the doctors list their qualifications and registration numbers, that scans and the embryology lab are in-house, and that fees are explained in writing before you start. Ask to meet the fertility specialist who will plan your treatment.',
   },
   {
     id: 3,
@@ -56,15 +56,15 @@ const data = [
   },
   {
     id: 5,
-    Question: 'Who is the best infertility doctor in Bangalore?',
+    Question: 'How do I choose a fertility doctor in Bangalore?',
     Answer:
-      'At GarbhaGudi IVF Centre, we have a team of highly experienced infertility specialists who are dedicated to providing the best possible care to our patients. We do not single out any one doctor as the "best" as all of our doctors are highly skilled and experienced in their fields.',
+      'Look for a recognised qualification in reproductive medicine (such as FRM, FNB or M.Ch), a valid registration number, and a centre you can reach easily for frequent visits. Each GarbhaGudi doctor profile lists all three.',
   },
   {
     id: 6,
-    Question: 'Is IVF 100% accurate?',
+    Question: 'Does IVF always work?',
     Answer:
-      "IVF is a highly accurate and effective fertility treatment, but it's important to note that success rates can vary depending on individual factors.",
+      'No treatment can promise a pregnancy, and results vary from person to person. Our IVF doctor will explain what your medical reports mean for you, along with the risks and your options.',
   },
   {
     id: 7,

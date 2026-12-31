@@ -22,30 +22,17 @@ const WhyGG = () => {
               <div className='w-full shrink-0 grow-0 basis-auto lg:w-6/12 xl:w-8/12'>
                 <div className='px-6 py-12 md:px-12'>
                   <h2 className='mb-4 text-left font-heading text-2xl font-bold text-gray-800 dark:text-gray-200 lg:text-center'>
-                    Why GarbhaGudi should be your next destination to complete your family?
+                    Why Couples Choose GarbhaGudi IVF Centre
                   </h2>
                   <p className='mb-6 font-content text-gray-800 dark:text-gray-200'>
-                    GarbhaGudi is a leading{' '}
+                    Couples in Bangalore have come to{' '}
                     <Link href={'/'} className='text-gg-500 hover:underline dark:text-gg-400'>
-                      IVF Clinic and Hospital in Bangalore
+                      GarbhaGudi IVF Centre
                     </Link>{' '}
-                    with over 15 years of experience in providing comprehensive fertility solutions.
-                    It has a renowned team of specialists, state-of-the-art infrastructure,
-                    transparent pricing, and consistently high success rates in assisted
-                    reproductive techniques. GarbhaGudi's holistic approach to{' '}
-                    <Link
-                      href={'/treatments/infertility-treatment-in-bangalore'}
-                      className='text-gg-500 hover:underline dark:text-gg-400'
-                    >
-                      fertility treatment
-                    </Link>{' '}
-                    addresses physical, emotional, and psychological aspects and includes nutrition
-                    counseling and stress management. Choose GarbhaGudi for personalized and
-                    compassionate care at the{' '}
-                    <Link href={'/'} className='text-gg-500 hover:underline dark:text-gg-400'>
-                      Best IVF Clinic and Hospital in Bangalore
-                    </Link>{' '}
-                    .
+                    since 2011 for fertility care that is detailed and personal. You get a dedicated
+                    team of fertility specialists, fees explained upfront, and support for your mind
+                    as well as your body, with nutrition counselling and stress management alongside
+                    medical treatment. .
                   </p>
                 </div>
               </div>

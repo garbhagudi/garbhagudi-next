@@ -61,14 +61,14 @@ const Data = [
     treatent: 'IVF Treatment',
     desc: (
       <div>
-        Unlock the doors of parenthood with GarbhaGudi's advanced{' '}
+        IVF at GarbhaGudi
         <Link
           href={'/treatments/ivf-treatment-in-bangalore'}
           className='text-gg-500 hover:underline dark:text-gg-400'
         >
-          IVF treatment In Banglore
+          IVF Centre in Bangalore:
         </Link>
-        and give your dreams of starting a family a new lease of life.
+        from your first scan to embryo transfer, one team plans and explains every stage.
       </div>
     ),
     link: '/treatments/ivf-treatment-in-bangalore',
@@ -79,14 +79,14 @@ const Data = [
     treatent: 'ICSI',
     desc: (
       <div>
-        Take the first step towards parenthood with GarbhaGudi's state-of-the-art{' '}
         <Link
           href={'/treatments/icsi-treatment-in-bangalore'}
           className='text-gg-500 hover:underline dark:text-gg-400'
         >
-          ICSI treatment In Banglore
+          ICSI in Bangalore
         </Link>
-        , which offers a high success rate for couples struggling with infertility.
+        ,when your IVF specialist advises it. You'll know why it is recommended and what each step
+        involves before you begin.
       </div>
     ),
     link: '/treatments/icsi-treatment-in-bangalore',
@@ -97,14 +97,14 @@ const Data = [
     treatent: 'IUI',
     desc: (
       <div>
-        Experience the joy of parenthood with GarbhaGudi's{' '}
         <Link
           href={'/treatments/iui-treatment-in-bangalore'}
           className='text-gg-500 hover:underline dark:text-gg-400'
         >
-          IUI treatment In Banglore
+          IUI in Bangalore
         </Link>
-        , designed to increase your chances of pregnancy in a natural way.
+        : a less invasive option that many couples consider first. Our fertility specialist will
+        tell you whether it suits your medical reports.
       </div>
     ),
     link: '/treatments/iui-treatment-in-bangalore',
@@ -115,14 +115,8 @@ const Data = [
     treatent: 'Infertility Treatment',
     desc: (
       <div>
-        GarbhaGudi IVF Centre - Your Path to Parenthood Begins Here. Discover Advanced{' '}
-        <Link
-          href={'/treatments/infertility-treatment-in-bangalore'}
-          className='text-gg-500 hover:underline dark:text-gg-400'
-        >
-          Infertility Treatments in Bangalore
-        </Link>{' '}
-        Today!
+        Not sure where to start? Begin with a fertility assessment for both partners and leave with
+        a detailed plan for what comes next.
       </div>
     ),
     link: '/treatments/infertility-treatment-in-bangalore',

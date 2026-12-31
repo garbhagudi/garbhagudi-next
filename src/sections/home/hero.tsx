@@ -15,51 +15,23 @@ const Hero = () => {
         <div className={`${column} text-center lg:col-start-1 lg:text-left`}>
           <div>
             <div className='font-heading text-4xl font-extrabold tracking-tight text-gray-800 dark:text-gray-200 max-sm:text-3xl sm:leading-none lg:text-5xl'>
-              <span className='md:block'>Experience the Joy</span>{' '}
+              <span className='md:block'>Your IVF plan and cost,</span>{' '}
               <span className='text-gg-500 dark:text-gg-400 md:mt-2 md:block'>
-                of Being Complete...
+                explained in full before you begin.
               </span>
             </div>
             <div className='text-md mt-2 text-right font-content font-bold text-gray-800 dark:text-gray-200'>
-              ...with the <h1 className='inline-block'>Best IVF Centre in Bangalore</h1>
+              ...with the{' '}
+              <h1 className='inline-block'>IVF and Fertility Care in Bangalore, Since 2011</h1>
             </div>
           </div>
           <div className='mt-6'>
-            <p className='font-content text-base text-gray-800 dark:text-gray-200 sm:mt-5 sm:text-lg lg:text-base'>
-              GarbhaGudi is a chain of new generation{' '}
-              <Link
-                href={'/treatments/infertility-treatment-in-bangalore'}
-                className='text-gg-500 hover:underline dark:text-gg-400'
-              >
-                infertility treatment hospitals
-              </Link>{' '}
-              equipped with state-of-the-art infrastructure and cutting-edge technology to address
-              this ever-increasing infertility problem. It was founded by a team of committed
-              entrepreneurs and healthcare specialists, led by{' '}
-              <Link
-                href={'/fertility-experts/dr-asha-s-vijay'}
-                className='text-gg-500 hover:underline dark:text-gg-400'
-              >
-                Dr. Asha S Vijay
-              </Link>
-              , a renowned gynaecologist and fertility specialist.
-            </p>
+            Founded in 2011 by Dr Asha S Vijay (MBBS, DNB (OBG), DGO, PGD-RM&E) and a team of
+            healthcare entrepreneurs, GarbhaGudi IVF Centre brings fertility specialists,
+            embryologists, andrologists, yoga therapists and a psychiatric consultant under one
+            roof, so every part of your care is planned together.
             <h2 className='mt-5 font-content text-base font-semibold text-gray-800 dark:text-gray-200'>
-              GarbhaGudi{' '}
-              <Link href={'/'} className='text-gg-500 hover:underline dark:text-gg-400'>
-                IVF Centre in Bangalore
-              </Link>{' '}
-              Has Been Awarded as the Best Fertility &amp;{' '}
-              <Link href={'/'} className='text-gg-500 hover:underline dark:text-gg-400'>
-                IVF Hospital
-              </Link>{' '}
-              for It's High Success Rates &amp; Holistic Approach to{' '}
-              <Link
-                href={'/infertility'}
-                className='font-bold text-gg-500 hover:underline dark:text-gg-400'
-              >
-                Fertility Treatment
-              </Link>
+              Recognition for GarbhaGudi IVF Centre
             </h2>
           </div>
           <div className='flex flex-wrap items-start justify-center gap-3 pt-6 lg:mt-auto lg:justify-start'>

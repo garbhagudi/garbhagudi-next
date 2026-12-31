@@ -8,7 +8,7 @@ const Stats = dynamic(() => import('./home/stats/stats'), { ssr: false });
 const WhyGG = dynamic(() => import('./home/whyGarbhaGudi'), { ssr: false });
 const Stat = dynamic(() => import('./home/stat'), { ssr: false });
 const BlogsSnip = dynamic(() => import('./home/newBlogs'), { ssr: false });
-const Testimonial = dynamic(() => import('sections/home/testimonial'), { ssr: false });
+// const Testimonial = dynamic(() => import('sections/home/testimonial'), { ssr: false });
 
 const HomeComponent = ({ blogsPassthrough }) => {
   return (
@@ -22,7 +22,7 @@ const HomeComponent = ({ blogsPassthrough }) => {
       <WhyGG />
       <Stat />
       <BlogsSnip posts={blogsPassthrough} />
-      <Testimonial />
+      {/* <Testimonial /> */}
     </div>
   );
 };

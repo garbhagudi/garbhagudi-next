@@ -46,17 +46,20 @@ const IndexPage = ({ articles }: Article) => {
         <meta name='title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
         <meta
           name='description'
-          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation..'
+          content={`Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation.`}
         />
 
         {/* Open Graph / Facebook */}
 
-        <meta property='og:title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
+        <meta
+          property='og:title'
+          content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre'
+        />
         <meta property='og:site_name' content='GarbhaGudi IVF Centre' />
         <meta property='og:url' content='https://garbhagudi.com' />
         <meta
           property='og:description'
-          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation. .'
+          content={`Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation.`}
         />
         <meta property='og:type' content='website' />
         <meta
@@ -68,10 +71,13 @@ const IndexPage = ({ articles }: Article) => {
 
         <meta name='twitter:card' content='summary_large_image' />
         <meta name='twitter:site' content='@garbhagudiivf' />
-        <meta name='twitter:title' content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre' />
+        <meta
+          name='twitter:title'
+          content='Fertility Consultants in Bangalore | GarbhaGudi IVF Centre'
+        />
         <meta
           name='twitter:description'
-          content='Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation. .'
+          content={`Looking for a fertility consultant in Bangalore? Meet GarbhaGudi's fertility specialists and andrologists, understand your medical reports and book a consultation.`}
         />
         <meta
           name='twitter:image'
@@ -97,7 +103,8 @@ const IndexPage = ({ articles }: Article) => {
         Fertility Consultants
       </h1>
       <p className='mx-auto max-w-7xl px-1 pt-6 text-center font-content font-semibold'>
-        Not sure which specialist you need? Start here. Our fertility specialists and andrologists start by listening, then read your medical reports and explain your options in plain words.
+        Not sure which specialist you need? Start here. Our fertility specialists and andrologists
+        start by listening, then read your medical reports and explain your options in plain words.
       </p>
       <div className='mx-auto flex max-w-7xl py-6 sm:py-12'>
         <div className='mx-auto grid grid-cols-1 gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3'>

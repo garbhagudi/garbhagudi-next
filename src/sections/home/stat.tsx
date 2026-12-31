@@ -1,27 +1,17 @@
 import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+// import Link from 'next/link';
 
 const metrics = [
   {
-    id: 1,
-    stat: '15,000+',
-    emphasis: 'Happy Families',
-  },
-  {
     id: 2,
-    stat: '500+',
-    emphasis: 'Free Fertility Awareness Camps',
+    stat: '',
+    emphasis: 'Fertility awareness camps in the community',
   },
   {
     id: 3,
     stat: '10',
     emphasis: 'Infertility Centres in Karnataka and Tamil Nadu',
-  },
-  {
-    id: 4,
-    stat: '',
-    emphasis: 'Excellent IVF Success Rate',
   },
 ];
 
@@ -50,17 +40,11 @@ const Stat = () => {
       <div className='mx-auto max-w-4xl px-4 sm:px-6 lg:max-w-7xl lg:px-8 xl:grid xl:grid-flow-col-dense xl:grid-cols-2 xl:gap-x-8'>
         <div className='relative pb-64 pt-12 sm:pb-64 sm:pt-24 xl:col-start-1 xl:pb-24'>
           <p className='mt-3 font-heading text-3xl font-extrabold text-gray-800 dark:text-gray-200'>
-            Our Ever-Growing Success
+            How We Support You
           </p>
           <p className='mt-5 font-content text-lg text-gray-800 dark:text-gray-200'>
-            GarbhaGudi is a place where dreams come alive, hopes never fade, and possibilities never
-            end. As one of the finest{' '}
-            <Link href='/' className='text-gg-500 hover:underline dark:text-gg-400'>
-              IVF Centre in Bangalore
-            </Link>
-            , we ceaselessly work to help you cherish the golden moment of holding your little
-            bundles of joy. Along with our quality of treatment and care, some of the other
-            contributing factors for achieving high success rates are:
+            From diagnosis to treatment and follow-up, we stay with you at every stage. Alongside
+            medical care, here is what that looks like:
           </p>
           <div className='mt-12 flex flex-col gap-x-6 gap-y-8'>
             {metrics.map((item) => (
