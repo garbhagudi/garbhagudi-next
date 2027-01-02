@@ -32,6 +32,9 @@ const getDrivePreviewUrl = (link?: string): string | null => {
   return null;
 };
 
+// Hygraph media entries kept out of the Publications page.
+const HIDDEN_MEDIA_IDS = ['cmw51nlgu0d8906pkhagrskox']; // Paripoorna 2026
+
 export const getStaticProps = async () => {
   const { data } = await apolloClient.query({
     query: gql`
@@ -51,7 +54,7 @@ export const getStaticProps = async () => {
 
   return {
     props: {
-      medias: data.medias,
+      medias: data.medias.filter(({ id }) => !HIDDEN_MEDIA_IDS.includes(id)),
     },
     revalidate: 180,
   };

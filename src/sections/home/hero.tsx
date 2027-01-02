@@ -1,18 +1,14 @@
 import React from 'react';
 import Link from 'next/link';
-import Paripoorna from 'sections/home/paripoorna';
 
-const column = 'lg:row-start-1 lg:flex lg:flex-col';
 const cta =
   'rounded-md bg-gg-500 px-3 py-2 text-sm font-bold text-white hover:bg-gg-600 dark:bg-gg-400 dark:text-gray-800 dark:hover:bg-gg-500';
 
 const Hero = () => {
   return (
     <main className='my-8 bg-white dark:bg-gray-800 sm:mt-8'>
-      {/* Mobile: Paripoorna first, stacked. Desktop: Experience the Joy left, Paripoorna right. */}
-      <div className='mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2'>
-        <Paripoorna className={`${column} lg:col-start-2`} />
-        <div className={`${column} text-center lg:col-start-1 lg:text-left`}>
+      <div className='mx-auto max-w-4xl px-4 sm:px-6'>
+        <div className='text-center'>
           <div>
             <div className='font-heading text-4xl font-extrabold tracking-tight text-gray-800 dark:text-gray-200 max-sm:text-3xl sm:leading-none lg:text-5xl'>
               <span className='md:block'>Experience the Joy</span>{' '}
@@ -20,7 +16,7 @@ const Hero = () => {
                 of Being Complete...
               </span>
             </div>
-            <div className='text-md mt-2 text-right font-content font-bold text-gray-800 dark:text-gray-200'>
+            <div className='text-md mt-2 font-content font-bold text-gray-800 dark:text-gray-200'>
               ...with the <h1 className='inline-block'>Best IVF Centre in Bangalore</h1>
             </div>
           </div>
@@ -62,7 +58,7 @@ const Hero = () => {
               </Link>
             </h2>
           </div>
-          <div className='flex flex-wrap items-start justify-center gap-3 pt-6 lg:mt-auto lg:justify-start'>
+          <div className='flex flex-wrap items-start justify-center gap-3 pt-6'>
             <Link href={'/about/awards-and-accolades'} className={cta}>
               View Awards and Accolades
             </Link>
